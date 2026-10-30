@@ -1,4 +1,5 @@
-import { STUDIO_LEAD, STUDIO_KEYS } from "./studio-bank";
+import { LEGACY_STUDIO_KEY_IDS } from "./legacy-voice-types";
+import { STUDIO_LEAD } from "./studio-bank";
 export const LEAD_IDS = [
   "cowbell",
   "brightSaw",
@@ -88,7 +89,7 @@ export const LEGACY_BACKING_IDS = [
   "synthbrass",
   "sinekeys",
   "accordion",
-  ...Object.keys(STUDIO_KEYS),
+  ...LEGACY_STUDIO_KEY_IDS,
 ];
 const leadAliases: Record<string, CuratedLeadId> = {
   flute: "airyFlute",

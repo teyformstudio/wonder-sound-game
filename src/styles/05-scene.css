@@ -131,7 +131,6 @@
   }
   .world[data-theme] .effects-shell .effect-pads {
     grid-template-columns: repeat(4, 44px);
-    gap: 7px;
   }
   .world[data-theme] .effects-shell .timed-group .effect-pads {
     grid-template-columns: repeat(5, 44px);

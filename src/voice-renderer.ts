@@ -1,17 +1,24 @@
-const driveCurves = new Map<string,Float32Array<ArrayBuffer>>();
-function driveCurve(drive:number,mode:string){
-  const key=mode+":"+drive;
-  const cached=driveCurves.get(key);if(cached)return cached;
-  const curve=new Float32Array(2048);
-  for(let i=0;i<curve.length;i++){
-    const x=(i/(curve.length-1)*2-1)*drive;
-    curve[i]=mode==="soft"?Math.tanh(x)/Math.tanh(drive):mode==="tube"?(Math.tanh(x+.18)-Math.tanh(.18))/1.18:Math.max(-.85,Math.min(.85,x));
+const driveCurves = new Map<string, Float32Array<ArrayBuffer>>();
+function driveCurve(drive: number, mode: string) {
+  const key = mode + ":" + drive;
+  const cached = driveCurves.get(key);
+  if (cached) return cached;
+  const curve = new Float32Array(2048);
+  for (let i = 0; i < curve.length; i++) {
+    const x = ((i / (curve.length - 1)) * 2 - 1) * drive;
+    curve[i] =
+      mode === "soft"
+        ? Math.tanh(x) / Math.tanh(drive)
+        : mode === "tube"
+          ? (Math.tanh(x + 0.18) - Math.tanh(0.18)) / 1.18
+          : Math.max(-0.85, Math.min(0.85, x));
   }
-  driveCurves.set(key,curve);return curve;
+  driveCurves.set(key, curve);
+  return curve;
 }
-import type {AudioClock,Engine} from "./audio";
-import type {VoiceProgram} from "./synthesis";
-const mtof=(midi:number)=>440*2**((midi-69)/12);
+import type { AudioClock, Engine } from "./audio";
+import type { VoiceProgram } from "./synthesis";
+const mtof = (midi: number) => 440 * 2 ** ((midi - 69) / 12);
 const voices = new WeakMap<BaseAudioContext, Set<AudioScheduledSourceNode>>();
 function register<T extends AudioScheduledSourceNode>(source: T): T {
   const set = voices.get(source.context);
@@ -20,7 +27,12 @@ function register<T extends AudioScheduledSourceNode>(source: T): T {
   return source;
 }
 
-export function registerVoiceContext(ctx:BaseAudioContext,sources:Set<AudioScheduledSourceNode>){voices.set(ctx,sources);}
+export function registerVoiceContext(
+  ctx: BaseAudioContext,
+  sources: Set<AudioScheduledSourceNode>,
+) {
+  voices.set(ctx, sources);
+}
 /* ---------- helpers ---------- */
 
 export function finish(source: AudioScheduledSourceNode, nodes: AudioNode[]) {
@@ -240,7 +252,10 @@ export function playProgram(
       const tone = osc(ctx, v.wave, f * ratio, t, cents);
       if (v.glideFrom && v.glideTime) {
         tone.frequency.setValueAtTime(v.glideFrom * (v.octave ?? 1) * ratio, t);
-        tone.frequency.exponentialRampToValueAtTime(f * ratio, t + Math.min(v.glideTime, gate * .7));
+        tone.frequency.exponentialRampToValueAtTime(
+          f * ratio,
+          t + Math.min(v.glideTime, gate * 0.7),
+        );
       } else if (v.pitchStart) {
         tone.frequency.setValueAtTime(f * ratio * v.pitchStart, t);
         tone.frequency.exponentialRampToValueAtTime(f * ratio, t + 0.045);
@@ -255,8 +270,8 @@ export function playProgram(
         const initial = gain.gain.value;
         gain.gain.setValueAtTime(initial, t);
         gain.gain.exponentialRampToValueAtTime(
-          Math.max(.0001, initial * .12),
-          t + Math.max(.035, v.decay / Math.pow(ratio, v.partialDecay * .5)),
+          Math.max(0.0001, initial * 0.12),
+          t + Math.max(0.035, v.decay / Math.pow(ratio, v.partialDecay * 0.5)),
         );
       }
       tone.connect(gain);
@@ -278,13 +293,19 @@ export function playProgram(
     }),
   );
   if (v.bodyLevel) {
-    const body = osc(ctx, "triangle", f, t), bodyGain = level(ctx, v.bodyLevel);
+    const body = osc(ctx, "triangle", f, t),
+      bodyGain = level(ctx, v.bodyLevel);
     if (v.glideFrom && v.glideTime) {
       body.frequency.setValueAtTime(v.glideFrom * (v.octave ?? 1), t);
-      body.frequency.exponentialRampToValueAtTime(f, t + Math.min(v.glideTime, gate * .7));
+      body.frequency.exponentialRampToValueAtTime(
+        f,
+        t + Math.min(v.glideTime, gate * 0.7),
+      );
     }
-    body.connect(bodyGain); bodyGain.connect(filter);
-    sources.push(body); nodes.push(body, bodyGain);
+    body.connect(bodyGain);
+    bodyGain.connect(filter);
+    sources.push(body);
+    nodes.push(body, bodyGain);
   }
   if (v.fm && sources[0]) {
     const mod = osc(ctx, "sine", f * (v.ratio ?? 2), t);
@@ -367,4 +388,3 @@ export function playProgram(
   });
   if (sources[0]) finish(sources[0], nodes);
 }
-

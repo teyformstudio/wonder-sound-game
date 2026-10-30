@@ -1,4 +1,4 @@
-import {useRef,useLayoutEffect} from "react";
+import { useRef, useLayoutEffect } from "react";
 export function HarmonyLine({ text }: { text: string }) {
   const box = useRef<HTMLElement>(null);
   const line = useRef<HTMLSpanElement>(null);

@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "check": "tsc --noEmit",
     "release": "node scripts/release.mjs",
-    "build:web": "node scripts/build-web.mjs"
+    "build:web": "node scripts/build-web.mjs",
+    "test": "node scripts/test-core.mjs"
   },
   "dependencies": {
     "@breezystack/lamejs": "^1.2.7",

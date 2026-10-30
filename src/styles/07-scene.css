@@ -150,7 +150,6 @@
     gap: 0;
   }
   .world[data-theme] .header-tools .menu-toggle {
-    rotate: 0;
     width: 44px;
     height: 44px;
     min-height: 44px;
@@ -184,9 +183,6 @@
   .brand {
     align-items: center;
     min-height: 36px;
-  }
-  .world[data-theme] .band {
-    padding-top: 0;
   }
   .hero-hit .figure {
     height: calc(100% - 12px);
@@ -559,15 +555,12 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.28fr);
     grid-template-rows: auto auto auto;
-    gap: 4px 6px;
-    align-items: center;
   }
   .world[data-theme] .control-deck .transport {
     display: contents;
   }
   .world[data-theme] .control-deck .primary-pair {
     grid-column: 1/-1;
-    grid-row: 1;
     justify-self: center;
     min-height: 62px;
     padding: 2px 0 5px;
@@ -588,14 +581,11 @@
   .world[data-theme] .control-deck .context-left {
     grid-column: 1;
     grid-row: 3;
-    justify-self: start;
     gap: 5px;
   }
   .world[data-theme] .control-deck .context-right {
     grid-column: 2;
     grid-row: 3;
-    justify-self: end;
-    gap: 6px;
   }
   .world[data-theme] .control-deck .effects-shell .effects {
     display: grid;
@@ -620,16 +610,12 @@
     grid-template-rows: 44px 44px;
     gap: 8px 7px;
   }
-  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pad {
-    grid-column: span 2;
-  }
   .world[data-theme]
     .control-deck
     .effects-shell
     .timed-group
     .effect-pad:nth-child(4) {
     grid-column: 2 / span 2;
-    grid-row: 2;
   }
   .world[data-theme]
     .control-deck
@@ -643,10 +629,8 @@
 /* Mobile: permanent effects | Surprise / Play + Record | temporary effects. */
 @media (max-width: 640px) and (orientation: portrait) {
   .world[data-theme] .control-deck {
-    grid-template-columns: 86px minmax(0, 1fr) 86px;
     grid-template-rows: auto auto;
     gap: 4px 6px;
-    align-items: center;
   }
   .world[data-theme] .control-deck .effects-shell,
   .world[data-theme] .control-deck .effects-shell .effects {
@@ -655,7 +639,6 @@
   .world[data-theme] .control-deck .effect-group {
     grid-column: 1;
     grid-row: 1;
-    align-self: center;
   }
   .world[data-theme] .control-deck .timed-group {
     grid-column: 3;
@@ -664,7 +647,6 @@
   .world[data-theme] .control-deck .effects-shell .effect-pads {
     grid-template-columns: repeat(2, 40px);
     grid-template-rows: repeat(2, 40px);
-    gap: 6px;
   }
   .world[data-theme] .control-deck .effects-shell .effect-pad {
     width: 40px;
@@ -681,7 +663,6 @@
   .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
     grid-template-columns: repeat(4, 17px);
     grid-template-rows: repeat(3, 40px);
-    gap: 6px;
   }
   .world[data-theme] .control-deck .effects-shell .timed-group .effect-pad {
     grid-column: span 2;
@@ -710,22 +691,16 @@
     grid-template-columns: 50px 36px;
     grid-template-rows: 44px 50px;
     gap: 8px 6px;
-    align-items: center;
-    justify-content: center;
     min-height: 0;
-    padding: 0;
-    align-self: center;
   }
   .world[data-theme] .control-deck .surprise-button {
     grid-column: 1/-1;
     grid-row: 1;
     width: 92px;
-    min-width: 0;
     height: 44px;
     min-height: 44px;
     padding: 5px 6px;
     font-size: 15px;
-    border-radius: 14px;
   }
   .world[data-theme] .control-deck .surprise-button > svg {
     display: none;
@@ -745,9 +720,6 @@
   .world[data-theme] .control-deck .record-button {
     grid-column: 2;
     grid-row: 2;
-    width: 36px;
-    height: 36px;
-    min-height: 36px;
     flex-basis: 36px;
   }
   .world[data-theme] .control-deck .record-button > svg {
@@ -784,15 +756,6 @@
   .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
     grid-template-columns: repeat(2, 40px);
     grid-template-rows: repeat(2, 40px);
-    gap: 6px;
-  }
-  .world[data-theme]
-    .control-deck
-    .effects-shell
-    .timed-group
-    .effect-pad:nth-child(n) {
-    grid-column: auto;
-    grid-row: auto;
   }
   .world[data-fx-panel="true"] .control-deck .primary-pair {
     position: relative;

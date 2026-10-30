@@ -29,7 +29,10 @@ let active = false;
 let loaded = false;
 let ready: Promise<void> | null = null;
 let settingsListener: ((s: Settings) => void) | null = null;
-const portalHost = /(^|\.)(crazygames\.com|crazygamesfiles\.com)$/.test(location.hostname);
+const portalHost = /(^|\.)(crazygames\.com|crazygamesfiles\.com)$/.test(
+  location.hostname,
+);
+const sdkTimeout = portalHost ? 15000 : 3500;
 const muteListeners = new Set<(mute: boolean) => void>();
 let muted = new URLSearchParams(location.search).get("muteAudio") === "true";
 const safe = (f: () => void) => {
@@ -40,6 +43,12 @@ const safe = (f: () => void) => {
   }
 };
 export const platform = {
+  get requiresSDK() {
+    return portalHost && import.meta.env.VITE_PLATFORM !== "standalone";
+  },
+  get sdkReady() {
+    return sdk !== null;
+  },
   get muted() {
     return muted;
   },
@@ -60,7 +69,7 @@ export const platform = {
       if (!window.CrazyGames?.SDK) {
         await new Promise<void>((resolve) => {
           const script = document.createElement("script");
-          const timeout = window.setTimeout(resolve, 3500);
+          const timeout = window.setTimeout(resolve, sdkTimeout);
           const done = () => {
             window.clearTimeout(timeout);
             resolve();
@@ -82,7 +91,7 @@ export const platform = {
             new Promise((_, reject) => {
               timeout = window.setTimeout(
                 () => reject(new Error("SDK timeout")),
-                3500,
+                sdkTimeout,
               );
             }),
           ]);

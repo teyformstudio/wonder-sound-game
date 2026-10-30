@@ -1,5 +1,14 @@
-import {animateInstrument} from "./scene-motion";
-import {HarmonyLine} from "./HarmonyLine";
+import {
+  createInternalRecorder,
+  decodeRecording,
+  releaseRecording,
+  type Recording,
+} from "./recording";
+import { useGameKeyboard } from "./useGameKeyboard";
+import { TEMPOS, feelFor } from "./song-settings";
+import { scheduleTransport } from "./transport";
+import { animateInstrument } from "./scene-motion";
+import { HarmonyLine } from "./HarmonyLine";
 import { tapeOutputTime } from "./tape-motion";
 import {
   useEffect,
@@ -27,7 +36,6 @@ import {
   playStep,
   previewInstrument,
   audioBufferToMp3,
-  audioBufferToWav,
   type Engine,
 } from "./audio";
 import {
@@ -60,7 +68,6 @@ import {
   meterGroups,
   type InstrumentId,
   type VoiceChoices,
-  type Feel,
 } from "./music";
 import {
   UI,
@@ -103,29 +110,16 @@ type Panel =
     }
   | null;
 const RECORD_LIMIT = 90;
-const TEMPOS = [0.85, 1, 1.18];
 const clock = (n: number) =>
   `${Math.floor(n / 60)
     .toString()
     .padStart(2, "0")}:${Math.floor(n % 60)
     .toString()
     .padStart(2, "0")}`;
-const feelFor = (m: Mix): Feel => ({
-  ...FEELS[m.style],
-  bpm: Math.round(FEELS[m.style].bpm * TEMPOS[m.tempo]),
-});
 const snapshot = () => {
   const m = platform.read<unknown>("ws.mix.v1", null);
   return validMix(m) ? upgradeArrangement(m) : freshMix();
 };
-type Recording = {
-  url: string;
-  wav: Blob;
-  buffer: AudioBuffer;
-  mp3: Blob | null;
-  mp3Url: string | null;
-};
-
 export default function App() {
   const [mix, setMix] = useState<Mix>(snapshot);
   const mixRef = useRef(mix);
@@ -185,7 +179,6 @@ export default function App() {
   const [saveName, setSaveName] = useState("");
   const [notice, setNotice] = useState("");
   const [burst, setBurst] = useState(0);
-  const [, setHistory] = useState<Mix[]>([]);
   const [recording, setRecording] = useState(false);
   const [seconds, setSeconds] = useState(0);
   const [encoding, setEncoding] = useState(false);
@@ -195,6 +188,7 @@ export default function App() {
   const [, setStorageOk] = useState(true);
   const engineRef = useRef<Engine | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
+  const recordingPending = useRef(false);
   const voicePresses = useRef(
     new Map<
       number,
@@ -320,8 +314,7 @@ export default function App() {
     );
     timers.current.add(timer);
   }
-  function commit(next: Mix, undo = false) {
-    if (undo) setHistory((h) => [...h.slice(-11), mixRef.current]);
+  function commit(next: Mix) {
     mixRef.current = next;
     setMix(next);
   }
@@ -481,8 +474,11 @@ export default function App() {
     commit(next);
     if (!next.active[id]) {
       delete expressionAt.current[id];
-      heroes.current[id]?.querySelectorAll(".mouth,.mouth-open,.mouth-tongue")
-        .forEach(el => el.getAnimations().forEach(animation => animation.cancel()));
+      heroes.current[id]
+        ?.querySelectorAll(".mouth,.mouth-open,.mouth-tongue")
+        .forEach((el) =>
+          el.getAnimations().forEach((animation) => animation.cancel()),
+        );
     }
     const audio = await getAudio();
     if (!audio) return;
@@ -600,7 +596,7 @@ export default function App() {
       voices: { ...current.voices, [id]: voice },
       active: { ...current.active, [id]: true },
     } as Mix;
-    commit(next, true);
+    commit(next);
     updateProgress((p) => ({
       sounds: [...new Set([...p.sounds, `${id}.${voice}`])],
     }));
@@ -642,7 +638,7 @@ export default function App() {
       variants: { ...current.variants, [id]: variant },
       active: { ...current.active, [id]: true },
     };
-    commit(next, true);
+    commit(next);
     updateProgress((p) => ({ patterns: p.patterns + 1 }));
     await audition(id, next);
     announce(`${t.newPattern} · ${trackName(id)}`);
@@ -665,7 +661,7 @@ export default function App() {
         ...voicesFor(nextFeel, version),
       },
     };
-    commit(next, true);
+    commit(next);
     setWindows(emptyTimed());
     windowsRef.current = emptyTimed();
     engineRef.current?.silence();
@@ -692,19 +688,16 @@ export default function App() {
     };
     const version = Math.floor(Math.random() * 5);
     const harmony = createHarmony(f, current.harmony, version);
-    commit(
-      {
-        ...current,
-        style: index,
-        harmony,
-        ...freshSong(f, harmony, version),
-        voices: {
-          ...voicesFor(f, version),
-        },
-        active: { ...ALL_ON },
+    commit({
+      ...current,
+      style: index,
+      harmony,
+      ...freshSong(f, harmony, version),
+      voices: {
+        ...voicesFor(f, version),
       },
-      true,
-    );
+      active: { ...ALL_ON },
+    });
     engineRef.current?.silence();
     windowsRef.current = emptyTimed();
     setWindows(emptyTimed());
@@ -713,7 +706,7 @@ export default function App() {
     celebrate();
   }
   function changeTempo(level: number) {
-    commit({ ...mixRef.current, tempo: level }, true);
+    commit({ ...mixRef.current, tempo: level });
     transport.current.fx = "";
   }
   async function changeKey() {
@@ -730,7 +723,7 @@ export default function App() {
         current.patterns,
       ),
     };
-    commit(next, true);
+    commit(next);
     engineRef.current?.silence();
     engineRef.current?.activate();
     resetTransport();
@@ -764,7 +757,7 @@ export default function App() {
         ...current,
         effects: { ...current.effects, [key]: !current.effects[key] },
       };
-      commit(next, true);
+      commit(next);
       audio.setEffects(
         activeEffects(next.effects, windowsRef.current, Math.max(0, head.bar)),
         feel.bpm,
@@ -775,10 +768,32 @@ export default function App() {
     }
     transport.current.fx = "";
   }
-  function pulse(id: InstrumentId, strength: number, step: number, note?: {position:number;length:number;strike:number}) {
+  function pulse(
+    id: InstrumentId,
+    strength: number,
+    step: number,
+    note?: { position: number; length: number; strike: number },
+  ) {
     const hero = heroes.current[id];
-    if (!hero || !motionRef.current || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    animateInstrument({hero,id,strength,step,note,lit:playingRef.current && mixRef.current.active[id],bpm:feel.bpm,theme:worldRef.current?.dataset.theme ?? "dark",crunch:mixRef.current.effects.crunch,braking:Boolean(visualBrake.current),expressionAt:expressionAt.current});
+    if (
+      !hero ||
+      !motionRef.current ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    animateInstrument({
+      hero,
+      id,
+      strength,
+      step,
+      note,
+      lit: playingRef.current && mixRef.current.active[id],
+      bpm: feel.bpm,
+      theme: worldRef.current?.dataset.theme ?? "dark",
+      crunch: mixRef.current.effects.crunch,
+      braking: Boolean(visualBrake.current),
+      expressionAt: expressionAt.current,
+    });
   }
   function finishRecording() {
     window.clearTimeout(limitRef.current);
@@ -799,80 +814,59 @@ export default function App() {
       announce(t.recordUnsupported);
       return;
     }
-    const audio = await getAudio();
-    if (!audio?.recordTarget) return;
-    if (!playingRef.current) await start();
+    if (recordingPending.current) return;
+    recordingPending.current = true;
     try {
-      const mime = [
-        "audio/webm;codecs=opus",
-        "audio/mp4",
-        "audio/ogg;codecs=opus",
-      ].find((m) => MediaRecorder.isTypeSupported(m));
-      const recorder = new MediaRecorder(
+      const audio = await getAudio();
+      if (!audio?.recordTarget || !mounted.current) return;
+      if (!playingRef.current) await start();
+      if (!playingRef.current || !mounted.current) return;
+      const recorder = createInternalRecorder(
         audio.recordTarget.stream,
-        mime ? { mimeType: mime } : undefined,
-      );
-      const chunks: Blob[] = [];
-      recorder.ondataavailable = (e) => {
-        if (e.data.size) chunks.push(e.data);
-      };
-      recorder.onerror = () => {
-        window.clearTimeout(limitRef.current);
-        setRecording(false);
-        setEncoding(false);
-        announce(tRef.current.recordError);
-      };
-      recorder.onstop = async () => {
-        if (!mounted.current) return;
-        try {
-          const raw = new Blob(chunks, { type: recorder.mimeType });
-          if (!raw.size) throw new Error("empty");
-          const buffer = await audio.ctx.decodeAudioData(
-            await raw.arrayBuffer(),
-          );
-          const wav = audioBufferToWav(buffer);
-          const previous = resultRef.current;
-          if (previous) {
-            URL.revokeObjectURL(previous.url);
-            if (previous.mp3Url) URL.revokeObjectURL(previous.mp3Url);
-          }
-          const rec: Recording = {
-            url: URL.createObjectURL(wav),
-            buffer,
-            wav,
-            mp3: null,
-            mp3Url: null,
-          };
-          if (!mounted.current) {
-            URL.revokeObjectURL(rec.url);
-            return;
-          }
-          resultRef.current = rec;
-          setResult(rec);
-          setPanel({ type: "record" });
-          stop();
-          updateProgress({ recorded: true });
-          celebrate();
+        async (raw) => {
+          if (!mounted.current) return;
           try {
-            const mp3 = await audioBufferToMp3(buffer);
-            if (mounted.current) {
-              const ready = { ...rec, mp3, mp3Url: URL.createObjectURL(mp3) };
-              resultRef.current = ready;
-              setResult(ready);
+            const rec = await decodeRecording(audio.ctx, raw);
+            releaseRecording(resultRef.current);
+            const buffer = rec.buffer;
+            if (!mounted.current) {
+              URL.revokeObjectURL(rec.url);
+              return;
+            }
+            resultRef.current = rec;
+            setResult(rec);
+            setPanel({ type: "record" });
+            stop();
+            updateProgress({ recorded: true });
+            celebrate();
+            try {
+              const mp3 = await audioBufferToMp3(buffer);
+              if (mounted.current) {
+                const ready = { ...rec, mp3, mp3Url: URL.createObjectURL(mp3) };
+                resultRef.current = ready;
+                setResult(ready);
+              }
+            } catch {
+              if (mounted.current) announce(tRef.current.exportError);
             }
           } catch {
-            if (mounted.current) announce(tRef.current.exportError);
+            if (mounted.current) announce(tRef.current.recordError);
+          } finally {
+            if (mounted.current) {
+              setEncoding(false);
+              setSeconds(0);
+              recorderRef.current = null;
+            }
           }
-        } catch {
-          if (mounted.current) announce(tRef.current.recordError);
-        } finally {
-          if (mounted.current) {
-            setEncoding(false);
-            setSeconds(0);
-            recorderRef.current = null;
-          }
-        }
-      };
+        },
+        () => {
+          window.clearTimeout(limitRef.current);
+          recorderRef.current = null;
+          setRecording(false);
+          setEncoding(false);
+          announce(tRef.current.recordError);
+        },
+      );
       recorder.start(200);
       recorderRef.current = recorder;
       setSeconds(0);
@@ -883,6 +877,8 @@ export default function App() {
       );
     } catch {
       announce(t.recordError);
+    } finally {
+      recordingPending.current = false;
     }
   }
   function saveMix() {
@@ -908,7 +904,7 @@ export default function App() {
     announce(t.saved);
   }
   async function loadMix(entry: SavedMix) {
-    commit(upgradeArrangement(entry.mix), true);
+    commit(upgradeArrangement(entry.mix));
     engineRef.current?.silence();
     setWindows(emptyTimed());
     windowsRef.current = emptyTimed();
@@ -985,92 +981,69 @@ export default function App() {
         document.hidden
       )
         return;
-      const current = mixRef.current;
-      const f = feelFor(current);
-      const tr = transport.current;
-      const duration = 60 / f.bpm / 4;
-      if (tr.time < audio.ctx.currentTime - 0.2)
-        tr.time = audio.ctx.currentTime + 0.03;
-      while (tr.time < audio.ctx.currentTime + 0.11) {
-        const step = tr.step % f.steps;
-        const bar = Math.floor(tr.step / f.steps);
-        const at = tr.time + (step % 2 ? duration * f.swing : 0);
-        const fx = activeEffects(current.effects, windowsRef.current, bar);
-        const signature = JSON.stringify([fx, f.bpm, f.steps]);
-        if (signature !== tr.fx) {
-          audio.setEffects(fx, f.bpm, at, barDuration(f.steps, f.bpm));
-          tr.fx = signature;
-        }
-        const strengths: Partial<Record<InstrumentId, number>> = {};
-        for (const id of IDS)
-          if (current.active[id])
-            strengths[id] = playStep(
-              audio,
-              id,
-              current.patterns,
-              current.harmony,
-              f,
-              bar,
-              step,
-              at,
-              current.voices,
-            );
-        scheduleVisual(at, () => {
-          if (!playingRef.current) return;
-          setHead({ step, bar });
-          if (
-            fx.sidechain &&
-            current.active.drums &&
-            (barOf(current.patterns.drums, bar)[step]?.kick ?? 0) > 0.05 &&
-            motionRef.current &&
-            !matchMedia("(prefers-reduced-motion: reduce)").matches
-          ) {
-            for (const id of ["bass", "synth", "keys"] as InstrumentId[]) {
-              if (!current.active[id]) continue;
-              heroes.current[id]
-                ?.querySelector<HTMLElement>(".pump-shell")
-                ?.animate(
-                  [
-                    { transform: "scaleY(1)" },
+      scheduleTransport(
+        audio,
+        mixRef.current,
+        windowsRef.current,
+        transport.current,
+        ({ current, f, step, bar, at, fx, strengths }) => {
+          scheduleVisual(at, () => {
+            if (!playingRef.current) return;
+            setHead({ step, bar });
+            if (
+              fx.sidechain &&
+              current.active.drums &&
+              (barOf(current.patterns.drums, bar)[step]?.kick ?? 0) > 0.05 &&
+              motionRef.current &&
+              !matchMedia("(prefers-reduced-motion: reduce)").matches
+            ) {
+              for (const id of ["bass", "synth", "keys"] as InstrumentId[]) {
+                if (!current.active[id]) continue;
+                heroes.current[id]
+                  ?.querySelector<HTMLElement>(".pump-shell")
+                  ?.animate(
+                    [
+                      { transform: "scaleY(1)" },
+                      {
+                        transform: `scaleY(${id === "synth" ? 0.95 : 0.85})`,
+                        offset: 0.12,
+                      },
+                      { transform: "scaleY(1)" },
+                    ],
                     {
-                      transform: `scaleY(${id === "synth" ? 0.95 : 0.85})`,
-                      offset: 0.12,
+                      duration: Math.min(360, (60 / f.bpm) * 720),
+                      easing: "ease-out",
                     },
-                    { transform: "scaleY(1)" },
-                  ],
-                  {
-                    duration: Math.min(360, (60 / f.bpm) * 720),
-                    easing: "ease-out",
-                  },
-                );
+                  );
+              }
             }
-          }
-          for (const id of IDS)
-            if ((strengths[id] ?? 0) > 0) {
-              const hit = barOf<unknown>(current.patterns[id], bar)[step];
-              const event = (hit ?? {}) as unknown as Record<string, number>;
-              const chord = current.harmony[bar % 16 >= 8 ? "B" : "A"][bar % 4];
-              pulse(id, strengths[id]!, step, {
-                position: (event.rel ?? event.tone ?? 0) + chord.root,
-                length: ((event.len ?? 1) * 60) / f.bpm / 4,
-                strike: Math.max(
-                  event.snare ?? 0,
-                  event.tom ?? 0,
-                  event.clap ?? 0,
-                  (event.hat ?? 0) * 0.45,
-                  (event.open ?? 0) * 0.5,
-                ),
-              });
+            for (const id of IDS)
+              if ((strengths[id] ?? 0) > 0) {
+                const hit = barOf<unknown>(current.patterns[id], bar)[step];
+                const event = (hit ?? {}) as unknown as Record<string, number>;
+                const chord =
+                  current.harmony[bar % 16 >= 8 ? "B" : "A"][bar % 4];
+                pulse(id, strengths[id]!, step, {
+                  position: (event.rel ?? event.tone ?? 0) + chord.root,
+                  length: ((event.len ?? 1) * 60) / f.bpm / 4,
+                  strike: Math.max(
+                    event.snare ?? 0,
+                    event.tom ?? 0,
+                    event.clap ?? 0,
+                    (event.hat ?? 0) * 0.45,
+                    (event.open ?? 0) * 0.5,
+                  ),
+                });
+              }
+            if (step === 0 && Object.values(current.active).some(Boolean)) {
+              heardBars.current.add(bar);
+              if (heardBars.current.size >= 16)
+                updateProgress({ fullSong: true });
             }
-          if (step === 0 && Object.values(current.active).some(Boolean)) {
-            heardBars.current.add(bar);
-            if (heardBars.current.size >= 16)
-              updateProgress({ fullSong: true });
-          }
-        });
-        tr.time += duration;
-        tr.step++;
-      }
+          });
+        },
+        playStep,
+      );
     };
     tick();
     const interval = window.setInterval(tick, 25);
@@ -1093,28 +1066,11 @@ export default function App() {
     document.addEventListener("visibilitychange", onVisibility);
     return () => document.removeEventListener("visibilitychange", onVisibility);
   }, [volume]);
-  useEffect(() => {
-    const keydown = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement;
-      if (
-        target.closest("input,select,textarea,audio,dialog") ||
-        e.ctrlKey ||
-        e.metaKey ||
-        e.altKey ||
-        e.repeat
-      )
-        return;
-      if (e.code === "Space" && target.tagName !== "BUTTON") {
-        e.preventDefault();
-        void togglePlay();
-      } else if (["1", "2", "3", "4"].includes(e.key)) {
-        e.preventDefault();
-        void toggleTrack(IDS[Number(e.key) - 1]);
-      } else if (e.key.toLowerCase() === "m") setMuted((v) => !v);
-      else if (e.key.toLowerCase() === "r") void remix();
-    };
-    window.addEventListener("keydown", keydown);
-    return () => window.removeEventListener("keydown", keydown);
+  useGameKeyboard({
+    togglePlay,
+    toggleTrack,
+    remix,
+    toggleMute: () => setMuted((v) => !v),
   });
   useEffect(() => {
     mounted.current = true;
@@ -1136,11 +1092,7 @@ export default function App() {
         r.stop();
       }
       engineRef.current?.close();
-      const res = resultRef.current;
-      if (res) {
-        URL.revokeObjectURL(res.url);
-        if (res.mp3Url) URL.revokeObjectURL(res.mp3Url);
-      }
+      releaseRecording(resultRef.current);
       platform.playing(false);
     };
   }, []);
@@ -1978,7 +1930,17 @@ export default function App() {
                 </span>
                 <h3>{t.introTitle}</h3>
               </div>
-              {import.meta.env.VITE_PLATFORM === "standalone" && <p><a href="./about/" target="_blank" rel="noopener noreferrer">{lang === "ru" ? "Об игре и сохранениях" : lang === "es" ? "Acerca del juego" : "About the game and saved mixes"}</a></p>}
+              {import.meta.env.VITE_PLATFORM === "standalone" && (
+                <p>
+                  <a href="./about/" target="_blank" rel="noopener noreferrer">
+                    {lang === "ru"
+                      ? "Об игре и сохранениях"
+                      : lang === "es"
+                        ? "Acerca del juego"
+                        : "About the game and saved mixes"}
+                  </a>
+                </p>
+              )}
               <ol className="help-steps">
                 {[1, 2, 3, 4].map((n) => (
                   <li key={n}>

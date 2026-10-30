@@ -422,24 +422,12 @@
     max-width: 50%;
     gap: 13px;
   }
-  .context-left {
-    left: 0;
-  }
-  .context-right {
-    right: 0;
-  }
   .context-button {
     min-height: 38px;
     padding: 0 3px;
   }
   .context-button > strong {
     font-size: 15px;
-  }
-  .context-button > small {
-    font-size: 9px;
-  }
-  .context-button em {
-    font-size: 7px;
   }
   .style-context {
     min-width: 90px;
@@ -586,14 +574,7 @@
   .context-button em {
     font-size: 8px;
   }
-  .context-button {
-    min-height: 44px;
-  }
-  .context-left {
-    left: 0;
-  }
   .context-right {
-    right: 0;
     gap: 10px;
   }
   .style-context {
@@ -885,7 +866,6 @@
   }
   .transport {
     flex-basis: 146px;
-    padding-top: 52px;
   }
   .key-context {
     min-width: 95px;

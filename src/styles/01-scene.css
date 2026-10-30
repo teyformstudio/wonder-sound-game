@@ -501,8 +501,6 @@ svg {
 .die > span {
   display: grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
   border: 2px solid #4b5e45;
   border-radius: 12px;
   background: color-mix(in srgb, var(--track) 38%, #fffdf4);

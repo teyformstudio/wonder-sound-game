@@ -4,7 +4,7 @@ import type { GlyphKind } from "./effects";
 
 const INK = "#3b2250";
 
-export function LogoMark() {
+export const LogoMark = memo(function LogoMark() {
   return (
     <svg viewBox="0 0 48 48" aria-hidden="true">
       <circle
@@ -33,13 +33,13 @@ export function LogoMark() {
       <circle cx="28.5" cy="27.5" r="3.2" fill={INK} />
     </svg>
   );
-}
+});
 
 const CLOUD_BODY =
   "M44 94C20 94 8 77 21 65C13 46 34 33 54 42C60 20 92 12 108 31C122 12 158 16 166 41C189 34 210 53 198 69C216 78 206 94 184 94Z";
 
 /** Пухлое облачко в стиле сказочной книжки. Спит, пока тихо; просыпается, когда играет музыка. */
-export function Cloud({
+export const Cloud = memo(function Cloud({
   id,
   face = false,
   tone = "lilac",
@@ -161,7 +161,7 @@ export function Cloud({
       )}
     </svg>
   );
-}
+});
 
 export function MagicGem() {
   return (
@@ -283,7 +283,7 @@ export function SoundIcon() {
   );
 }
 
-export function TimedAura() {
+export const TimedAura = memo(function TimedAura() {
   return (
     <span className="timed-aura" aria-hidden="true">
       <svg className="roll-confetti" viewBox="0 0 200 200">
@@ -330,9 +330,9 @@ export function TimedAura() {
       </svg>
     </span>
   );
-}
+});
 
-export function EffectGlyph({ kind }: { kind: GlyphKind }) {
+export const EffectGlyph = memo(function EffectGlyph({ kind }: { kind: GlyphKind }) {
   if (kind === "wave")
     return (
       <svg
@@ -492,9 +492,9 @@ export function EffectGlyph({ kind }: { kind: GlyphKind }) {
       />
     </svg>
   );
-}
+});
 
-export function PlayGlyph({ paused }: { paused: boolean }) {
+export const PlayGlyph = memo(function PlayGlyph({ paused }: { paused: boolean }) {
   return paused ? (
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path
@@ -512,7 +512,7 @@ export function PlayGlyph({ paused }: { paused: boolean }) {
       />
     </svg>
   );
-}
+});
 
 function Eyes({ x, y, r = 8.5 }: { x: number; y: number; r?: number }) {
   const gap = r * 3.2;
@@ -1197,7 +1197,7 @@ function CharacterArt({ id }: { id: InstrumentId }) {
 
 export const Character = memo(CharacterArt);
 
-export function VoiceRandomIcon() {
+export const VoiceRandomIcon = memo(function VoiceRandomIcon() {
   return (
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path
@@ -1209,8 +1209,8 @@ export function VoiceRandomIcon() {
       />
     </svg>
   );
-}
-export function PatternRandomIcon() {
+});
+export const PatternRandomIcon = memo(function PatternRandomIcon() {
   return (
     <svg viewBox="0 0 32 32" aria-hidden="true">
       {[0, 1, 2].flatMap((row) =>
@@ -1235,4 +1235,4 @@ export function PatternRandomIcon() {
       )}
     </svg>
   );
-}
+});
