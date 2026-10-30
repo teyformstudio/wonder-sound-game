@@ -1978,6 +1978,7 @@ export default function App() {
                 </span>
                 <h3>{t.introTitle}</h3>
               </div>
+              {import.meta.env.VITE_PLATFORM === "standalone" && <p><a href="./about/" target="_blank" rel="noopener noreferrer">{lang === "ru" ? "Об игре и сохранениях" : lang === "es" ? "Acerca del juego" : "About the game and saved mixes"}</a></p>}
               <ol className="help-steps">
                 {[1, 2, 3, 4].map((n) => (
                   <li key={n}>
