@@ -1,0 +1,12 @@
+node_modules/
+dist/
+work/
+.superdesign/tmp/
+.DS_Store
+
+web-dist/
+release/
+.ui-craft/
+.superdesign/
+*qa.html
+src/*qa.ts

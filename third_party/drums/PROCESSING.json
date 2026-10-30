@@ -1,0 +1,325 @@
+[
+  {
+    "file": "house/kick-1.wav",
+    "source": "work/drums/source/uzu-drumkit/bd/10_bd_switchangel.wav",
+    "layer": null,
+    "seconds": 0.28131519274376415,
+    "peakDb": -2.5,
+    "sha256": "7237b05fd78c4393993f700e719e5f07034774be9afb8c36fde5daaa24ea00d5"
+  },
+  {
+    "file": "house/snare-1.wav",
+    "source": "work/drums/source/uzu-drumkit/sd/13_sd_switchangel_2.wav",
+    "layer": null,
+    "seconds": 0.2218140589569161,
+    "peakDb": -4.500000476837158,
+    "sha256": "692badb04f0a7b10e6cfe3c4973ab909006393af46a42737f8d4c2f016791f31"
+  },
+  {
+    "file": "house/clap-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+    "layer": null,
+    "seconds": 0.4556916099773243,
+    "peakDb": -7.0,
+    "sha256": "ecdefe29b50b1ad19355f7e41d70f09355281c515a4630f8ba5c7ef08a8690ab"
+  },
+  {
+    "file": "house/hat-1.wav",
+    "source": "work/drums/source/uzu-drumkit/hh/10_hh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.19,
+    "peakDb": -17.0,
+    "sha256": "c06d8411aa0c09a91b65d92edd8197ab2d905ea01d22d02f2bf0486bbaabbf9a"
+  },
+  {
+    "file": "house/open-1.wav",
+    "source": "work/drums/source/uzu-drumkit/oh/10_oh_switchangel.wav",
+    "layer": null,
+    "seconds": 1.1,
+    "peakDb": -14.5,
+    "sha256": "42c4694627550bdcf34b0709ed10a19910822462033db3d7e3bd4643dc4af646"
+  },
+  {
+    "file": "house/crash-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+    "layer": null,
+    "seconds": 0.8586621315192744,
+    "peakDb": -13.5,
+    "sha256": "a706edafd24ebb11958395e9f8dc9dcb06c77bf399f8e500760313dac564b6fc"
+  },
+  {
+    "file": "house/tom-1.wav",
+    "source": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+    "layer": null,
+    "seconds": 0.8856916099773242,
+    "peakDb": -7.0,
+    "sha256": "65610fb7cfddfb8c6a548d1dadb8abd627ca5777f20d3b45d586fc2b1f332e32"
+  },
+  {
+    "file": "trap/kick-1.wav",
+    "source": "work/drums/source/uzu-drumkit/bd/16_bd_switchangel.wav",
+    "layer": null,
+    "seconds": 0.19378684807256236,
+    "peakDb": -3.500000238418579,
+    "sha256": "774c16d9bb9fa1bb95e04e865d369e2566ba9394b809ffb292d67679c0720fd0"
+  },
+  {
+    "file": "trap/snare-1.wav",
+    "source": "work/drums/source/uzu-drumkit/sd/12_sd_switchangel_2.wav",
+    "layer": null,
+    "seconds": 0.07603174603174603,
+    "peakDb": -4.500000476837158,
+    "sha256": "4951119f53b68805f24d5d0c49ec715e9a7f7ab62825685f6865f5ef889a6671"
+  },
+  {
+    "file": "trap/clap-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cp/11_cp_mot4i.wav",
+    "layer": null,
+    "seconds": 0.11777777777777777,
+    "peakDb": -7.0,
+    "sha256": "51fadb3366e28ae180fe55a5488f546254caba10a97f9b302f00dfc4e8987fce"
+  },
+  {
+    "file": "trap/hat-1.wav",
+    "source": "work/drums/source/uzu-drumkit/hh/14_hh_mot4i.wav",
+    "layer": null,
+    "seconds": 0.07498866213151928,
+    "peakDb": -17.0,
+    "sha256": "4e92d8a17ed58ac59726aea99b30a6a77a88bbb8b60e174e3aa8fe20ec468260"
+  },
+  {
+    "file": "trap/open-1.wav",
+    "source": "work/drums/source/uzu-drumkit/oh/13_oh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.32,
+    "peakDb": -14.5,
+    "sha256": "71f0ddef5820cf041fdf220e4ea8869f49c56dd71e37e41da9a6a382e4c7ba42"
+  },
+  {
+    "file": "trap/crash-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cr/11_cr_mot4i.wav",
+    "layer": null,
+    "seconds": 1.8,
+    "peakDb": -13.5,
+    "sha256": "5e88e9a4e60e14f642ce3690dbb3da4500e4c965646247342676ee2a123bcef3"
+  },
+  {
+    "file": "trap/tom-1.wav",
+    "source": "work/drums/source/uzu-drumkit/mt/10_mt_mot4i.wav",
+    "layer": null,
+    "seconds": 0.42,
+    "peakDb": -7.0,
+    "sha256": "069e1931283706f54c1bf1496bc3307e513f2362a04b972096d9c538863f27f8"
+  },
+  {
+    "file": "dnb/kick-1.wav",
+    "source": "work/drums/source/uzu-drumkit/bd/15_bd_switchangel.wav",
+    "layer": "uzu",
+    "seconds": 0.22,
+    "peakDb": -2.5,
+    "sha256": "97318f8d23e34bc54dd091715be650366fbbb2019b1358b7f49a0c47b8987dbf"
+  },
+  {
+    "file": "dnb/snare-1.wav",
+    "source": "work/drums/source/uzu-drumkit/sd/14_sd.wav",
+    "layer": "uzu",
+    "seconds": 0.16564625850340137,
+    "peakDb": -4.499999523162842,
+    "sha256": "32dea5021984ce3805c170184f96d0965184a2e6ee6958c8f3fd8f18f0cc0d7b"
+  },
+  {
+    "file": "dnb/clap-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+    "layer": null,
+    "seconds": 0.18,
+    "peakDb": -7.0,
+    "sha256": "31244e66fc34b194141bd6a4bcbc68862ba3c7fcd9a750f872a764ae6c9b52bd"
+  },
+  {
+    "file": "dnb/hat-1.wav",
+    "source": "work/drums/source/uzu-drumkit/hh/12_hh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.09,
+    "peakDb": -17.0,
+    "sha256": "0e23849395e5a6ff1624b8168bad67dadc81f4b52437d72bd034b3e4a9d80228"
+  },
+  {
+    "file": "dnb/open-1.wav",
+    "source": "work/drums/source/uzu-drumkit/oh/11_oh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.42,
+    "peakDb": -14.5,
+    "sha256": "331c1f1f58b430b0b0ff4f4b444fca8c9b4786725b8e5818f8bfe26b280bd5ab"
+  },
+  {
+    "file": "dnb/crash-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+    "layer": null,
+    "seconds": 0.8586621315192744,
+    "peakDb": -13.5,
+    "sha256": "a706edafd24ebb11958395e9f8dc9dcb06c77bf399f8e500760313dac564b6fc"
+  },
+  {
+    "file": "dnb/tom-1.wav",
+    "source": "work/drums/source/uzu-drumkit/ht/10_ht_mot4i.wav",
+    "layer": null,
+    "seconds": 0.41285714285714287,
+    "peakDb": -7.0,
+    "sha256": "22149c5a8c1978d71f255d37989bfa5c356f287d88f442c5fd5b1f5ef0aba5a5"
+  },
+  {
+    "file": "punchy/kick-1.wav",
+    "source": "work/drums/source/uzu-drumkit/bd/14_bd_switchangel.wav",
+    "layer": "virtuosity",
+    "seconds": 1.1499773242630384,
+    "peakDb": -2.5,
+    "sha256": "c8a91e9744ec55ab0607c44c4e2a4d85306434edf54093fcaf20ebed39ac1f35"
+  },
+  {
+    "file": "punchy/snare-1.wav",
+    "source": "work/drums/source/uzu-drumkit/sd/11_sd_switchangel_3.wav",
+    "layer": "virtuosity",
+    "seconds": 0.72,
+    "peakDb": -4.500000476837158,
+    "sha256": "abddd1db29a7f1e8191aee4df40ac2917120a53b53375eb4d214f18bf81f5b8b"
+  },
+  {
+    "file": "punchy/clap-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cp/11_cp_mot4i.wav",
+    "layer": null,
+    "seconds": 0.11777777777777777,
+    "peakDb": -7.0,
+    "sha256": "51fadb3366e28ae180fe55a5488f546254caba10a97f9b302f00dfc4e8987fce"
+  },
+  {
+    "file": "punchy/hat-1.wav",
+    "source": "work/drums/source/uzu-drumkit/hh/13_hh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.08811791383219955,
+    "peakDb": -17.0,
+    "sha256": "92add7ac3446b0f269156d3ef241397f95aef868cc19d5a6627fb60d133de7d6"
+  },
+  {
+    "file": "punchy/open-1.wav",
+    "source": "work/drums/source/uzu-drumkit/oh/12_oh_switchangel.wav",
+    "layer": null,
+    "seconds": 0.3741950113378685,
+    "peakDb": -14.5,
+    "sha256": "1a677bd3190203589b830216c9a57d033e8cfb573c9841940baa63b6f3706ade"
+  },
+  {
+    "file": "punchy/crash-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cr/11_cr_mot4i.wav",
+    "layer": null,
+    "seconds": 2.0,
+    "peakDb": -13.5,
+    "sha256": "dcfe7c21c81f03bae8cf7a0b9f821d1e5c525fadcb85102d4d4860251cabde56"
+  },
+  {
+    "file": "punchy/tom-1.wav",
+    "source": "work/drums/source/uzu-drumkit/mt/10_mt_mot4i.wav",
+    "layer": null,
+    "seconds": 0.4622902494331066,
+    "peakDb": -7.0,
+    "sha256": "53712c97066ad34aaf2408309370d01772ef9160c726bc9b4256b9023b1a3bc9"
+  },
+  {
+    "file": "acoustic/rock-kick-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl3_rr1.flac",
+    "layer": "uzu",
+    "seconds": 1.1499773242630384,
+    "peakDb": -2.5,
+    "sha256": "71085a3862318a2421d94351915d5aa2e57cabcd224be8191b0dea7ffc4f554f",
+    "preservedFrom": "dnb/kick-1.wav"
+  },
+  {
+    "file": "acoustic/rock-snare-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_rimshot_vl10.flac",
+    "layer": "uzu",
+    "seconds": 0.72,
+    "peakDb": -4.499999523162842,
+    "sha256": "a7cb177c7d3e529af7297058bc28f44cd6755a6aeabe9fe5d688be3b24e16626",
+    "preservedFrom": "dnb/snare-1.wav"
+  },
+  {
+    "file": "acoustic/rock-snare-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_rimshot_vl7.flac",
+    "layer": "uzu",
+    "seconds": 0.72,
+    "peakDb": -4.499999523162842,
+    "sha256": "32c9230cb13d5c0cab84eeead357bd17756504f22585ebe4bbe8bc77866f7604",
+    "preservedFrom": "dnb/snare-2.wav"
+  },
+  {
+    "file": "acoustic/rock-snare-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_rimshot_vl7.flac",
+    "layer": "uzu",
+    "seconds": 0.72,
+    "peakDb": -4.499999523162842,
+    "sha256": "32c9230cb13d5c0cab84eeead357bd17756504f22585ebe4bbe8bc77866f7604",
+    "preservedFrom": "dnb/snare-soft-1.wav"
+  },
+  {
+    "file": "acoustic/rock-clap-1.wav",
+    "source": "work/drums/source/uzu-drumkit/cp/11_cp_mot4i.wav",
+    "layer": null,
+    "seconds": 0.11777777777777777,
+    "peakDb": -7.0,
+    "sha256": "51fadb3366e28ae180fe55a5488f546254caba10a97f9b302f00dfc4e8987fce",
+    "preservedFrom": "dnb/clap-1.wav"
+  },
+  {
+    "file": "acoustic/rock-hat-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr1.flac",
+    "layer": null,
+    "seconds": 0.11498866213151927,
+    "peakDb": -17.0,
+    "sha256": "9686aa953c39652dba2de42d667b4d61dbfa9dd486b017e51335113117ffe3f6",
+    "preservedFrom": "dnb/hat-1.wav"
+  },
+  {
+    "file": "acoustic/rock-hat-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr2.flac",
+    "layer": null,
+    "seconds": 0.11498866213151927,
+    "peakDb": -17.0,
+    "sha256": "f4d96d5c662a46b0976e5f87e2f9452afb7a5a9b3029bb502d2d93466a32c170",
+    "preservedFrom": "dnb/hat-2.wav"
+  },
+  {
+    "file": "acoustic/rock-open-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_open_vl3_rr1.flac",
+    "layer": null,
+    "seconds": 0.6,
+    "peakDb": -14.5,
+    "sha256": "d4bb502c6ca75710789241ef6e8df1f2e52030323ccd9d0a6212a55dc7f95243",
+    "preservedFrom": "dnb/open-1.wav"
+  },
+  {
+    "file": "acoustic/rock-crash-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl3_rr2.flac",
+    "layer": null,
+    "seconds": 3.6,
+    "peakDb": -13.5,
+    "sha256": "7fd8b5e96266b7bef9ece4bb8d79be0d5d3e282668cc5c0c3605371a5688af17",
+    "preservedFrom": "dnb/crash-1.wav"
+  },
+  {
+    "file": "acoustic/rock-tom-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/htom/mid_htom_center_vl15.flac",
+    "layer": null,
+    "seconds": 1.2,
+    "peakDb": -6.999999046325684,
+    "sha256": "8b6a0b3d2eaa01d8e0a04ec1ffe5df936bc663ea497e23625077eeb2d09acc76",
+    "preservedFrom": "dnb/tom-1.wav"
+  },
+  {
+    "file": "acoustic/rock-tom-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/htom/mid_htom_center_vl10.flac",
+    "layer": null,
+    "seconds": 1.2,
+    "peakDb": -7.0,
+    "sha256": "e0fc80aaef0ec4db6ef07eec13cd052c0780c0c9876dc84232aa221dbffae636",
+    "preservedFrom": "dnb/tom-soft-1.wav"
+  }
+]

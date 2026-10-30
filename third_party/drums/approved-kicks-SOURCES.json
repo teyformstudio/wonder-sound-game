@@ -1,0 +1,29 @@
+[
+  {
+    "candidate": "A",
+    "author": "waveplaySFX",
+    "page": "https://freesound.org/people/waveplaySFX/sounds/243034/",
+    "preview": "https://cdn.freesound.org/previews/243/243034_1676145-hq.mp3",
+    "license": "CC0",
+    "bytes": 13280,
+    "sha256": "c1091e1310a5368be723c1a9bba51677218085a63f2a37ef8c8cad16aab7dbd0"
+  },
+  {
+    "candidate": "B",
+    "author": "tasmanian-drums",
+    "page": "https://freesound.org/people/tasmanian-drums/sounds/157757/",
+    "preview": "https://cdn.freesound.org/previews/157/157757_1117430-hq.mp3",
+    "license": "CC0",
+    "bytes": 10329,
+    "sha256": "5c85761c13db7b7e30d28bb081a0b21c5b60eca5bd302d71f7081900103bd927"
+  },
+  {
+    "candidate": "C",
+    "author": "waveplaySFX",
+    "page": "https://freesound.org/people/waveplaySFX/sounds/197462/",
+    "preview": "https://cdn.freesound.org/previews/197/197462_1676145-hq.mp3",
+    "license": "CC0",
+    "bytes": 26248,
+    "sha256": "1a0d6b2a3acbff284478b649a83c17bfb3685abec9a3311237c98902e3aa9b56"
+  }
+]

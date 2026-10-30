@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Свет и тьма сцены
+   --------------------------------------------------------------------------
+   Сцена тёмная по умолчанию: на паузе, а также у героя, который не играет.
+   Свет рождается только из звука — у играющего героя (.hero.is-live) горит
+   прожектор, а на каждой ноте он вспыхивает (см. pulse() в App.tsx).
+   ========================================================================== */
+
+/* ---------- тёмная сцена ---------- */
+
+.world .sky {
+  filter: saturate(0.9);
+}
+.world .ground,
+.world[data-mode="minor"] .ground {
+  filter: saturate(0.85);
+}
+
+/* Занавес темноты лежит поверх неба, облаков и земли, но под звёздами,
+   лучами и героями — поэтому светится только то, что звучит. */
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 85% 62% at 50% 80%, rgba(20, 12, 46, 0.6), rgba(8, 4, 24, 0.9) 100%);
+  opacity: 1;
+  transition: opacity 0.9s ease;
+}
+.world[data-live="true"] .veil {
+  opacity: 0.78;
+}
+
+/* Звёзды — единственное, что мерцает в темноте (их яркость качает filter,
+   а не opacity, поэтому режим «ночь» в миноре продолжает работать). */
+.world .stars {
+  opacity: 0.4;
+  animation: star-breathe 3.2s ease-in-out infinite alternate;
+}
+.world[data-mode="minor"] .stars {
+  opacity: 0.9;
+}
+.world[data-feel="space"] .stars {
+  opacity: 1;
+}
+@keyframes star-breathe {
+  from { filter: brightness(0.7); }
+  to { filter: brightness(1.2); }
+}
+
+.world[data-feel="disco"][data-live="true"] .beams {
+  opacity: 1;
+}
+
+/* ---------- свет героев ---------- */
+
+/* Луч сверху: горит, только пока герой играет, и вспыхивает на нотах. */
+.aurora i {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.aurora i.lit {
+  opacity: 0.22;
+}
+
+/* Пятно света у ног. */
+.hero .spot {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.hero.is-live .spot {
+  opacity: 0.3;
+}
+
+/* Герой без света тёмный и тусклый; под прожектором — яркий и тёплый. */
+.hero .character {
+  filter: brightness(0.5) saturate(0.7) drop-shadow(0 9px 0 rgba(8, 4, 22, 0.55));
+  transition: filter 0.45s ease;
+}
+.hero.is-live .character {
+  filter:
+    brightness(1.05) saturate(1.06)
+    drop-shadow(0 0 14px color-mix(in srgb, var(--glow) 70%, transparent))
+    drop-shadow(0 9px 0 rgba(20, 12, 38, 0.22));
+}
+
+.hero .platform {
+  filter: brightness(0.5) saturate(0.7);
+  transition: filter 0.45s ease, box-shadow 0.45s ease, background 0.45s ease;
+}
+.hero.is-live .platform {
+  filter: none;
+  background: linear-gradient(180deg, #fff2c8, var(--glow));
+  box-shadow:
+    0 5px 0 var(--ink),
+    0 7px 0 6px var(--glow),
+    0 20px 58px 16px color-mix(in srgb, var(--glow) 72%, transparent);
+}
+
+/* Голубая лужица под китом — тоже свет: видна только у играющего героя. */
+.puddle {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+.hero.is-live .puddle {
+  opacity: 0.55;
+}
+
+/* Светлячки появляются вместе со светом. */
+.fireflies {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.world[data-live="true"] .fireflies {
+  opacity: 1;
+}
+
+/* Подписи прямо на тёмном фоне должны читаться. */
+.top-whisper {
+  color: rgba(255, 244, 226, 0.74);
+  text-shadow: 0 1px 2px rgba(8, 4, 24, 0.7);
+}
+.hero .role {
+  color: rgba(255, 244, 226, 0.84);
+  text-shadow: 0 1px 2px rgba(8, 4, 24, 0.75);
+}
+.die > small {
+  color: #fff4e2;
+  text-shadow: 0 1px 2px rgba(8, 4, 24, 0.85);
+}
+
+.bird i {
+  border-top-color: rgba(255, 236, 200, 0.42);
+}
+
+/* ---------- облака ---------- */
+
+.cloud {
+  position: fixed;
+  z-index: 0;
+  top: var(--y, 12%);
+  left: 0;
+  width: var(--w, 220px);
+  pointer-events: none;
+  translate: -120% 0;
+  animation: cloud-drift var(--t, 90s) linear infinite;
+  animation-delay: var(--d, 0s);
+}
+.cloud-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 7px 0 rgba(59, 34, 80, 0.16));
+  animation: cloud-bob var(--bob, 7s) ease-in-out infinite;
+}
+.cloud-1 { --y: 9%;  --w: 250px; --t: 96s;  --d: -20s;  --bob: 7s; }
+.cloud-2 { --y: 24%; --w: 190px; --t: 122s; --d: -64s;  --bob: 8.5s; }
+.cloud-2 .cloud-svg { scale: -1 1; }
+.cloud-3 { --y: 4%;  --w: 150px; --t: 84s;  --d: -52s;  --bob: 6.5s; }
+.cloud-4 { --y: 33%; --w: 128px; --t: 142s; --d: -104s; --bob: 9s; }
+.cloud-4 .cloud-svg { scale: -1 1; }
+
+/* Облачка спят, пока тихо, и просыпаются, когда кто-то играет. */
+.cloud-eyes-open,
+.cloud-eyes-closed {
+  transition: opacity 0.4s ease;
+}
+.cloud-eyes-open { opacity: 0; }
+.cloud-eyes-closed { opacity: 1; }
+.world[data-live="true"] .cloud-eyes-open { opacity: 1; }
+.world[data-live="true"] .cloud-eyes-closed { opacity: 0; }
+.world[data-live="true"] .cloud-svg {
+  animation-duration: calc(var(--beat, 0.6s) * 8);
+}
+
+@keyframes cloud-drift {
+  from { translate: -120% 0; }
+  to { translate: calc(100vw + 24px) 0; }
+}
+@keyframes cloud-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* Низкие горизонтальные экраны: облака меньше и выше, чтобы не заслонять героев. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .cloud-1 { --w: 128px; --y: 10%; }
+  .cloud-2 { --w: 98px; --y: 22%; }
+  .cloud-3 { --w: 82px; --y: 3%; }
+  .cloud-4 { --w: 70px; --y: 30%; }
+}
+
+@media (max-width: 760px) {
+  .cloud-1 { --w: 170px; --y: 7%; }
+  .cloud-2 { --w: 130px; --y: 19%; }
+  .cloud-3 { --w: 104px; }
+  .cloud-4 { --w: 92px; --y: 28%; }
+}

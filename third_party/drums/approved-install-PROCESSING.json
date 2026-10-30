@@ -1,0 +1,44 @@
+[
+  {
+    "file": "dubstep-shared/snare.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/snare-1.wav",
+    "sha256": "768545673c5ee5735229c2e1525f1948acb5d8de00c71b58bf0edeb67e96aa7c"
+  },
+  {
+    "file": "dubstep-shared/clap.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/clap-1.wav",
+    "sha256": "ecdefe29b50b1ad19355f7e41d70f09355281c515a4630f8ba5c7ef08a8690ab"
+  },
+  {
+    "file": "dubstep-shared/hat.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/hat-1.wav",
+    "sha256": "c06d8411aa0c09a91b65d92edd8197ab2d905ea01d22d02f2bf0486bbaabbf9a"
+  },
+  {
+    "file": "dubstep-shared/open.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/open-1.wav",
+    "sha256": "42c4694627550bdcf34b0709ed10a19910822462033db3d7e3bd4643dc4af646"
+  },
+  {
+    "file": "dubstep-shared/crash.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/crash-1.wav",
+    "sha256": "a706edafd24ebb11958395e9f8dc9dcb06c77bf399f8e500760313dac564b6fc"
+  },
+  {
+    "file": "dubstep-shared/tom.wav",
+    "source": "outputs/drums/candidates/dubstep-v5-kit/dubstep/tom-1.wav",
+    "sha256": "65610fb7cfddfb8c6a548d1dadb8abd627ca5777f20d3b45d586fc2b1f332e32"
+  },
+  {
+    "file": "dubstepA/kick.wav",
+    "source": "work/drums/source/kicks-v6/A.mp3",
+    "processing": "Same silence trim and gain as approved v6; no EQ or distortion",
+    "sha256": "22b5cbb772a1941b3bb62f7d25f0db700ff5cdfc56e5d3eae803c67e9dc9608f"
+  },
+  {
+    "file": "dubstepB/kick.wav",
+    "source": "work/drums/source/kicks-v6/B.mp3",
+    "processing": "Same silence trim and gain as approved v6; no EQ or distortion",
+    "sha256": "c5698278df52d61a654b7e56f3770be9e29379378872d5138b96f5a2bc64f1d2"
+  }
+]

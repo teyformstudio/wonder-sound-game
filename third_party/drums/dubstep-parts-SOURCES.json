@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "kit": "dubstep",
+      "part": "kick",
+      "source": "work/drums/source/dubstep/kick-au5-preview.mp3",
+      "sha256": "c57ef9e5317feee490938297c1881acd68830885c2896830233373b541b91f2f",
+      "license": "CC0"
+    },
+    {
+      "kit": "dubstep",
+      "part": "snare",
+      "source": "work/drums/source/dubstep/snare-preview.mp3",
+      "sha256": "fb2ca1a6428d00f2cef33e974615e7ae99527c37572c15fc14ccbdbedb65c86a",
+      "license": "CC0"
+    },
+    {
+      "kit": "dubstep",
+      "part": "clap",
+      "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+      "sha256": "9eeb629263532a3ae972c2696d9fc524ace4bfc66eb36b697654d05408c1bbb6",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "dubstep",
+      "part": "hat",
+      "source": "work/drums/source/uzu-drumkit/hh/10_hh_switchangel.wav",
+      "sha256": "3a6dcb613a4a9955c03ea3270c50c1909acc12ac56a0a355394bafa81a391920",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "dubstep",
+      "part": "open",
+      "source": "work/drums/source/uzu-drumkit/oh/10_oh_switchangel.wav",
+      "sha256": "39b5d5e57e45ae47078438093b632c9b37e03d20b69c73febaaf67e8b860553c",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "dubstep",
+      "part": "crash",
+      "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+      "sha256": "12ac9540212c0570067ce6e63e7a4332223f4aaabb5b2d759ff3074c0361fc39",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "dubstep",
+      "part": "tom",
+      "source": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+      "sha256": "32111742c0573cf86e3081fff9f3cb81b386bf1c10393869fa4f368b5bbb6603",
+      "license": "Unlicense"
+    }
+  ],
+  "replacementKick": [
+    {
+      "part": "kick-au5",
+      "page": "https://freesound.org/people/mrbossosity/sounds/773544/",
+      "preview": "https://cdn.freesound.org/previews/773/773544_5004340-hq.mp3",
+      "license": "CC0",
+      "bytes": 4800,
+      "sha256": "c57ef9e5317feee490938297c1881acd68830885c2896830233373b541b91f2f"
+    }
+  ],
+  "installedInGame": false,
+  "checks": [
+    {
+      "file": "outputs/drums/candidates/dubstep-v5-groove.wav",
+      "seconds": 15.794285714285714,
+      "peak": 0.8799999952316284
+    },
+    {
+      "file": "outputs/drums/candidates/dubstep-v5-hits.wav",
+      "seconds": 13.0,
+      "peak": 0.8799999952316284
+    },
+    {
+      "file": "outputs/drums/candidates/dubstep-v5-full-audition.wav",
+      "seconds": 28.794285714285714,
+      "peak": 0.8799999952316284
+    }
+  ],
+  "note": "Audition assets: kick/snare derived from public HQ MP3; original WAV still requires Freesound login."
+}

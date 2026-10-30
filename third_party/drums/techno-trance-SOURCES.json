@@ -1,0 +1,74 @@
+{
+  "kit": "Techno / Trance",
+  "bpm": 140,
+  "status": "New additional candidate; does not replace any existing kit; not yet installed or approved",
+  "sources": [
+    {
+      "part": "kick",
+      "file": "techTrance/kick-1.wav",
+      "source": "work/drums/source/uzu-drumkit/bd/17_bd_switchangel.wav",
+      "license": "Unlicense",
+      "sourceSha256": "484a91b09ef6dd9df53427009a5f2e73c9a59b8749f522349bfb3ad8222feeb2",
+      "processedSha256": "8c8342a5d1610814c852bce4ed5a7bb8e32ba82ff7503c5bfef744824253da1d"
+    },
+    {
+      "part": "snare",
+      "file": "techTrance/snare-1.wav",
+      "source": "work/drums/source/libre/drums/Moderncat 0.1/Snare 4 @Lifeline.wav",
+      "license": "CC0",
+      "sourceSha256": "b1bb7b766824417e6282bddfe70b7d4e1de21e683303ea8167960b4f671b1bd1",
+      "processedSha256": "ed00d3147dfcecce902f6ff2cec9c8ad31dd7941da1f59036de0e0e21e9f70e1"
+    },
+    {
+      "part": "clap",
+      "file": "techTrance/clap-1.wav",
+      "source": "work/drums/source/libre/drums/one shot/claps/trap clap 2 @TeaBoi.wav",
+      "license": "CC0",
+      "sourceSha256": "d2407f708ced55f8c10ebc0519e08a275ae83da4ae3a76fcbf01e1e94d7112fe",
+      "processedSha256": "88decd09a08b79ae7106741ea829db7c719e6feb7e040406456f3b29a266dfd8"
+    },
+    {
+      "part": "hat",
+      "file": "techTrance/hat-1.wav",
+      "source": "work/drums/source/uzu-drumkit/hh/11_hh_mot4i.wav",
+      "license": "Unlicense",
+      "sourceSha256": "2d5985bbc2a25a5fcd43a67090179d375d021d154894b16e547ddda67efab310",
+      "processedSha256": "409cbd911e7a1f314550df487be3d7c365d8523f405a3976519e6e392ab424a7"
+    },
+    {
+      "part": "open",
+      "file": "techTrance/open-1.wav",
+      "source": "work/drums/source/uzu-drumkit/oh/12_oh_switchangel.wav",
+      "license": "Unlicense",
+      "sourceSha256": "9b3190a50c5d7b17ee9a74562851c2dc2a8778801f83095202c078cde975345c",
+      "processedSha256": "1a677bd3190203589b830216c9a57d033e8cfb573c9841940baa63b6f3706ade"
+    },
+    {
+      "part": "crash",
+      "file": "techTrance/crash-1.wav",
+      "source": "work/drums/source/uzu-drumkit/cr/11_cr_mot4i.wav",
+      "license": "Unlicense",
+      "sourceSha256": "0fd8dfeb7eccee5aad90154b25547ab4fa17ce09b8d187cb903fdc6a4edb6323",
+      "processedSha256": "dcfe7c21c81f03bae8cf7a0b9f821d1e5c525fadcb85102d4d4860251cabde56"
+    },
+    {
+      "part": "tom",
+      "file": "techTrance/tom-1.wav",
+      "source": "work/drums/source/uzu-drumkit/ht/10_ht_mot4i.wav",
+      "license": "Unlicense",
+      "sourceSha256": "8fecf73acc5c7f2336b3176ca4b32f59ab54d941bd6835bae43c5a3a9dfc31b2",
+      "processedSha256": "22149c5a8c1978d71f255d37989bfa5c356f287d88f442c5fd5b1f5ef0aba5a5"
+    }
+  ],
+  "sourceQuality": "original WAV for every part",
+  "sourceProjects": [
+    "https://github.com/tidalcycles/uzu-drumkit",
+    "https://github.com/TheSmallTeaBoi/the-libre-sample-pack"
+  ],
+  "processing": "Kick retains source tone with trim/gain only. Other parts: filtering/fade/gain; no proprietary sound-pack material.",
+  "pattern": "two repeated verse phrases, two chorus phrases; fills at bars 4 and 8",
+  "checks": {
+    "finite": true,
+    "parts": 7
+  }
+}

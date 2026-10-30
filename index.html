@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#e7f4ec" />
+    <meta
+      name="description"
+      content="Make music with four sound-reactive friends. Explore 40 styles, 63 sounds and your own creative spark in Wonder Sound."
+    />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/favicon.svg" />
+    <title>Wonder Sound — make a little music</title>
+    <style>
+      body {
+        margin: 0;
+        background: #e7f4ec;
+      }
+      .boot {
+        height: 100dvh;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        font:
+          600 15px "Trebuchet MS",
+          sans-serif;
+        color: #324e3c;
+      }
+      .boot-mark {
+        width: 48px;
+        height: 48px;
+        margin: 0 auto 12px;
+        border: 3px solid #324e3c;
+        border-radius: 15px;
+        background: #ffdc70;
+        display: grid;
+        place-items: center;
+        font-size: 28px;
+        transform: rotate(-8deg);
+      }
+      .boot p {
+        margin: 4px;
+      }
+      .boot span {
+        font-size: 11px;
+        color: #779171;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot">
+        <div class="boot-mark">♫</div>
+        <p>Wonder Sound</p>
+        <span>♪ · ♫ · ♪</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

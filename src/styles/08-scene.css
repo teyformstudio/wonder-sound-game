@@ -1,0 +1,160 @@
+/* All four chords stay together; HarmonyLine fits the font to the available width. */
+.world[data-theme] .context-button .chord-sequence {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  text-overflow: clip;
+  line-height: 1.2;
+}
+.world[data-theme] .chord-sequence > .harmony-line {
+  display: inline-block;
+  white-space: nowrap;
+  letter-spacing: normal;
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .control-deck .context-right {
+    justify-self: stretch;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+  .world[data-theme] .control-deck .context-right .key-context {
+    min-width: 0;
+    max-width: none;
+    flex: 1 1 0;
+    overflow: visible;
+  }
+}
+
+/* Temporary effects: flat monochrome commands, with no toy caps or coloured surfaces. */
+.world[data-theme] .control-deck .timed-group { --temporary-ink: #edf1f5; }
+.world[data-theme="light"] .control-deck .timed-group { --temporary-ink: #344750; }
+.world[data-theme] .control-deck .timed-group .effect-pad,
+.world[data-theme] .control-deck .timed-group .effect-pad:hover,
+.world[data-theme] .control-deck .timed-group .effect-pad.is-on {
+  color: var(--temporary-ink);
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: none !important;
+  transform: none !important;
+  rotate: 0deg !important;
+  outline: none;
+  opacity: .6;
+  overflow: visible;
+  transition: opacity 120ms ease;
+}
+.world[data-theme] .control-deck .timed-group .effect-pad:hover,
+.world[data-theme] .control-deck .timed-group .effect-pad.is-on { opacity: 1; }
+.world[data-theme] .control-deck .timed-group .effect-pad:focus-visible { outline: 1px dashed var(--temporary-ink); outline-offset: 3px; }
+.world[data-theme] .control-deck .timed-group .effect-pad:before,
+.world[data-theme] .control-deck .timed-group .effect-pad:after,
+.world[data-theme] .control-deck .timed-group .effect-led { display: none !important; }
+.world[data-theme] .control-deck .timed-group .effect-glyph { width: 100%; height: 100%; color: var(--temporary-ink); filter: none !important; }
+.world[data-theme] .control-deck .timed-group .effect-glyph > svg { width: 72%; height: 72%; color: inherit; filter: none !important; animation: none !important; }
+.timed-countdown { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; fill: none; stroke-width: 2; stroke-linecap: round; opacity: 0; }
+.is-on > .timed-countdown { opacity: 1; }
+.timer-track { stroke: currentColor; opacity: .2; }
+.timer-progress { stroke: currentColor; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.is-on:not(.pending) > .timed-countdown .timer-progress { animation: magic-countdown var(--fx-duration) linear both; }
+.pending > .timed-countdown .timer-progress { stroke-dasharray: .1 .1; stroke-dashoffset: 0; opacity: .6; }
+@keyframes magic-countdown { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1; } }
+@keyframes magic-roll { 50% { transform: rotate(12deg) scale(.96); } }
+@keyframes magic-rise { 50% { transform: translateY(-5px); } }
+@keyframes magic-crystal { 50% { transform: rotate(7deg) scale(1.06); } }
+.timed-aura {
+  position: absolute;
+  inset: -8% -7%;
+  pointer-events: none;
+  z-index: 3;
+}
+.timed-aura > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+.world[data-fx-roll="true"] .hero.is-live .roll-confetti {
+  opacity: 0.95;
+  animation: magic-roll calc(var(--beat) * 0.5) ease-in-out infinite;
+}
+.world[data-fx-sweep="true"] .hero.is-live .rise-comets {
+  opacity: 0.95;
+  animation: magic-rise var(--beat) ease-in-out infinite;
+}
+.world[data-fx-freeze="true"] .hero.is-live .reverse-trails {
+  opacity: 0.95;
+  animation: reverse-drift var(--beat) ease-in-out infinite;
+}
+.world[data-fx-filter="true"] .wave-background {
+  opacity: 1;
+  filter: saturate(1.8);
+}
+.world[data-fx-filter="true"] .wave-background i {
+  animation-duration: calc(var(--beat) * 3);
+}
+.world[data-fx-roll="true"] .hero.is-live .track-meter,
+.world[data-fx-roll="true"] .hero.is-live .hero-status {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .timed-aura > svg,
+  .timed-group .effect-glyph > svg {
+    animation: none !important;
+  }
+}
+
+.world[data-fx-sweep="true"] .rise-field {
+  opacity: 0;
+}
+
+/* The temporary scene marks share the same flat, single-colour visual language. */
+.world[data-theme] .timed-aura { color: #e5eaf3; }
+.world[data-theme="light"] .timed-aura { color: #44535f; }
+.timed-aura .roll-confetti path, .timed-aura .rise-comets path { stroke: currentColor; }
+.timed-aura .roll-confetti rect { fill: currentColor; }
+.timed-aura .reverse-trails path { fill: none; stroke: currentColor; stroke-width: 2; }
+
+.world[data-fx-freeze="true"] .freeze-field { opacity: 0; }
+.world[data-fx-filter="true"] .wave-background i { animation-duration: calc(var(--beat) * 8); }
+@keyframes reverse-drift { 0%,100% { transform: translateX(4px); opacity: .45; } 50% { transform: translateX(-9px); opacity: 1; } }
+
+/* Daylight needs denser coloured beams against the pale sky. */
+.world[data-theme="light"] .projector-mask > .spotlight {
+  background: linear-gradient(
+    color-mix(in srgb, var(--track) 34%, transparent),
+    color-mix(in srgb, var(--track) 88%, transparent)
+  );
+}
+.world[data-theme="light"] .hero.is-live .projector-mask > .spotlight {
+  opacity: 0.9;
+}
+
+/* A small readable record sits behind each playing figure. */
+.world[data-fx-sweep="true"] .hero.is-live .vinyl-disc {
+  opacity: .92;
+  z-index: -1;
+}
+.vinyl-record { transform-box: fill-box; transform-origin: center; }
+.world[data-fx-sweep="true"] .vinyl-record {
+  animation: vinyl-turn calc(var(--beat) * 4) cubic-bezier(.15,.6,.65,.2) infinite;
+}
+.hero:nth-of-type(even) .vinyl-disc { transform: translate(68%,8%); }
+@keyframes vinyl-turn { from { rotate: 0deg; } to { rotate: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .vinyl-record { animation: none !important; } }
+
+/* Compact desktop portal frames: keep all transport controls inside the stage. */
+@media (min-width: 641px) and (max-width: 1000px) {
+  .world[data-theme] .transport { gap: 8px; }
+  .world[data-theme] .transport .surprise-button { min-width: 150px; width: 170px; }
+  .world[data-theme] .transport .context-button { min-width: 0; }
+  .world[data-theme] .transport .key-context { max-width: 136px; }
+}
+@media (max-width: 640px) {
+  .world .hero-tools .die { min-width: 44px; min-height: 44px; }
+}

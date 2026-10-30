@@ -1,0 +1,138 @@
+[
+  {
+    "file": "acoustic/kick-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr1.flac",
+    "layer": null,
+    "seconds": 1.1499773242630384,
+    "peakDb": -2.5000009536743164,
+    "sha256": "699f59084c34ff1141630c93a0906c3ecd642012ac7c81f589ab892a359545e8"
+  },
+  {
+    "file": "acoustic/kick-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr2.flac",
+    "layer": null,
+    "seconds": 1.1499773242630384,
+    "peakDb": -2.5,
+    "sha256": "b66712f913e8a46df9c46fc0a9eab43ee2f6b0fe1a091ca2e5791408cb8db817"
+  },
+  {
+    "file": "acoustic/kick-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr1.flac",
+    "layer": null,
+    "seconds": 1.1499773242630384,
+    "peakDb": -2.5,
+    "sha256": "0167a813b933ef154d5a0e71258032ff66d2de0359e522f18b7d05b8b4ff54d3"
+  },
+  {
+    "file": "acoustic/snare-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl33.flac",
+    "layer": null,
+    "seconds": 0.72,
+    "peakDb": -4.500000476837158,
+    "sha256": "25bb5c4f50c233aa40e71029a6235e791bd06fa079641348bb5affae1492eaef"
+  },
+  {
+    "file": "acoustic/snare-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl18.flac",
+    "layer": null,
+    "seconds": 0.72,
+    "peakDb": -4.499999523162842,
+    "sha256": "85aedf8010cf399f6ac4d79103a17486ca9dc78e2ec760965a29561f0d3d0e83"
+  },
+  {
+    "file": "acoustic/snare-soft-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl26.flac",
+    "layer": null,
+    "seconds": 0.72,
+    "peakDb": -4.499999523162842,
+    "sha256": "80d8422d4f288ad8b68b565fe65dfbec79bff69c9d497f4e858aa35573125264"
+  },
+  {
+    "file": "acoustic/clap-1.wav",
+    "source": "work/drums/source/sounds-tr808-fischer/cp8/CP.WAV",
+    "layer": null,
+    "seconds": 0.5,
+    "peakDb": -7.0,
+    "sha256": "3e32bb1ec7add599d55780adb197839d80fc4e1ea5377fc3e034d31695df0dd1"
+  },
+  {
+    "file": "acoustic/hat-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr1.flac",
+    "layer": null,
+    "seconds": 0.19,
+    "peakDb": -17.0,
+    "sha256": "8457b79fd840141e54469131fc6df12e537da075b3beefcde5ebe38c47526ea2"
+  },
+  {
+    "file": "acoustic/hat-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr2.flac",
+    "layer": null,
+    "seconds": 0.19,
+    "peakDb": -17.0,
+    "sha256": "c7f305f759d6876af48b7779a258a93da3441135552dfadc4ae8a809e8d900f3"
+  },
+  {
+    "file": "acoustic/hat-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl2_rr1.flac",
+    "layer": null,
+    "seconds": 0.19,
+    "peakDb": -17.0,
+    "sha256": "2832e23729106b1ef3c9c62821168f7ca921d119cf8305ba28deb52a90fa256e"
+  },
+  {
+    "file": "acoustic/open-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_open_vl4_rr1.flac",
+    "layer": null,
+    "seconds": 1.1,
+    "peakDb": -14.5,
+    "sha256": "4587e8d53caef8ec22d1982b7607b4bff449b6c92962b79b85a26445ab1878cc"
+  },
+  {
+    "file": "acoustic/open-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_open_vl3_rr1.flac",
+    "layer": null,
+    "seconds": 1.1,
+    "peakDb": -14.5,
+    "sha256": "0eff3a50f861c08b1e204af6cd6b8007e24426f1dd562b2a933640167cc33eb6"
+  },
+  {
+    "file": "acoustic/crash-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl3_rr1.flac",
+    "layer": null,
+    "seconds": 3.6,
+    "peakDb": -13.5,
+    "sha256": "b2903efd5ce6f259296bdd17f65c8fa60da98214c805d5aa3b114b39682cb0ee"
+  },
+  {
+    "file": "acoustic/crash-2.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl3_rr2.flac",
+    "layer": null,
+    "seconds": 3.6,
+    "peakDb": -13.5,
+    "sha256": "7fd8b5e96266b7bef9ece4bb8d79be0d5d3e282668cc5c0c3605371a5688af17"
+  },
+  {
+    "file": "acoustic/crash-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl2_rr1.flac",
+    "layer": null,
+    "seconds": 3.6,
+    "peakDb": -13.5,
+    "sha256": "9799af0307ba13373b5b8d8c0a7122310ed93613be2d39cf279467dab203b868"
+  },
+  {
+    "file": "acoustic/tom-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/ltom/mid_ltom_center_vl14.flac",
+    "layer": null,
+    "seconds": 1.2,
+    "peakDb": -6.999999046325684,
+    "sha256": "dd53e1294dde4b9c62c9d9c12a3d830a350ed5694aeab3f92f6f4cd07f791d52"
+  },
+  {
+    "file": "acoustic/tom-soft-1.wav",
+    "source": "work/drums/source/virtuosity_drums/Samples/mid/ltom/mid_ltom_center_vl10.flac",
+    "layer": null,
+    "seconds": 1.2,
+    "peakDb": -7.0,
+    "sha256": "601a0553ee4c7082c317dfa59d7beea1b1ddec43176471785286c36158faf0d3"
+  }
+]

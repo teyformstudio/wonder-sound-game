@@ -1,0 +1,950 @@
+@keyframes surprise-sway {
+  0%,
+  100% {
+    rotate: -2deg;
+    translate: 0 0;
+  }
+  50% {
+    rotate: calc(-2deg + var(--scene-energy) * 3.5deg);
+    translate: 0 calc(var(--scene-energy) * -3px);
+  }
+}
+@keyframes projector-dance {
+  0% {
+    transform: rotate(calc(var(--scene-energy) * -12deg))
+      skewX(calc(var(--scene-energy) * -3deg));
+  }
+  100% {
+    transform: rotate(calc(var(--scene-energy) * 12deg))
+      skewX(calc(var(--scene-energy) * 3deg));
+  }
+}
+@keyframes cloud-dance {
+  0%,
+  100% {
+    transform: translateY(0) rotate(calc(var(--scene-energy) * -2deg))
+      scale(1, calc(1 - var(--scene-energy) * 0.02));
+  }
+  50% {
+    transform: translateY(calc(var(--scene-energy) * -9px))
+      rotate(calc(var(--scene-energy) * 2deg))
+      scale(
+        calc(1 + var(--scene-energy) * 0.02),
+        calc(1 + var(--scene-energy) * 0.03)
+      );
+  }
+}
+@keyframes cloud-face-joy {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(calc(var(--scene-energy) * -2px))
+      scale(1, calc(1 + var(--scene-energy) * 0.04));
+  }
+}
+/* Short portrait screens keep all four musicians visible. Effects scroll instead
+   of consuming a second row; tall phones retain the full two-row arrangement. */
+@media (max-width: 640px) and (orientation: portrait) and (max-height: 700px) {
+  .world[data-theme] .hero {
+    grid-template-rows: minmax(0, 1fr) 48px;
+  }
+  .world[data-theme] .hero-tools {
+    height: 48px;
+    gap: 16px;
+  }
+  .world[data-theme] .die,
+  .world[data-theme] .die > span {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .world[data-theme] .die > span > svg {
+    width: 38px;
+    height: 38px;
+  }
+  .world[data-theme] .effects-shell {
+    width: 100%;
+    min-width: 0;
+  }
+  .world[data-theme] .effects-shell .effects {
+    display: flex;
+    flex: 1;
+    max-width: 100%;
+    min-height: 80px;
+    height: 80px;
+    max-height: 80px;
+    gap: 14px;
+    padding: 8px 12px 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    scroll-padding: 12px;
+    touch-action: pan-x;
+  }
+  .world[data-theme] .effects-shell .effects::-webkit-scrollbar {
+    display: none;
+  }
+  .world[data-theme] .effects-shell .effect-group {
+    display: block;
+    flex: 0 0 auto;
+  }
+  .world[data-theme] .effects-shell .effect-pad {
+    touch-action: pan-x;
+    scroll-snap-align: start;
+  }
+  .world[data-theme]
+    .effects-shell
+    .effect-group:not(.timed-group)
+    .effect-pads {
+    margin-right: 0;
+  }
+  .world[data-theme] .effects-shell .timed-group {
+    padding: 0;
+  }
+  .control-deck:before {
+    top: -48px;
+  }
+  .hero-name {
+    font-size: 17px;
+  }
+}
+.mobile-burger-icon,
+.mobile-quick-controls {
+  display: none;
+}
+.desktop-menu-icon {
+  display: grid;
+  place-items: center;
+}
+.desktop-menu-icon > .icon {
+  width: 27px;
+  height: 27px;
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .playground {
+    position: relative;
+    padding-top: 0 !important;
+  }
+  .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 15;
+    min-height: 44px;
+    height: 44px;
+    padding: 0;
+    pointer-events: none;
+    align-items: flex-start;
+  }
+  .header .brand,
+  .header .header-tools {
+    pointer-events: auto;
+  }
+  .header-tools > .icon-button:not(.menu-toggle) {
+    display: none;
+  }
+  .header-tools {
+    gap: 0;
+  }
+  .world[data-theme] .header-tools .menu-toggle {
+    rotate: 0;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    min-width: 44px;
+    border-radius: 13px;
+  }
+  .desktop-menu-icon {
+    display: none;
+  }
+  .mobile-burger-icon {
+    display: block;
+    width: 25px;
+    height: 25px;
+  }
+  .world[data-theme] .brand {
+    gap: 6px;
+    animation-name: mobile-brand-bob;
+  }
+  .world[data-theme] .brand-mark {
+    width: 32px;
+    height: 32px;
+    transform: none;
+  }
+  .world[data-theme] .brand h1 {
+    display: block;
+    max-width: none;
+    white-space: nowrap;
+    font-size: 22px;
+    line-height: 1.1;
+  }
+  .brand {
+    align-items: center;
+    min-height: 36px;
+  }
+  .world[data-theme] .band {
+    padding-top: 0;
+  }
+  .hero-hit .figure {
+    height: calc(100% - 12px);
+  }
+  .mobile-quick-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .mobile-quick-controls > button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 58px;
+    padding: 10px 12px;
+    border: 2px solid #3b2250;
+    border-radius: 15px;
+    background: #c8e7ef;
+    color: #3b2250;
+    box-shadow:
+      inset 0 2px 0 #fff8e8,
+      0 4px 0 #7198ab;
+    font-size: 16px;
+    text-align: left;
+  }
+  .mobile-quick-controls > button:nth-child(2) {
+    background: #ffe09b;
+  }
+  .mobile-quick-controls > button:nth-child(4) {
+    background: #f8c5b6;
+  }
+  .mobile-quick-controls svg {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
+  }
+  .theme-switch-symbol {
+    font-size: 29px;
+    line-height: 1;
+    flex: 0 0 26px;
+  }
+}
+@keyframes mobile-brand-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(calc(var(--brand-joy) * 3px))
+      rotate(calc(var(--brand-joy) * 0.7deg));
+  }
+}
+/* Mobile burger stays quiet over the characters. */
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .header-tools .menu-toggle {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0;
+    rotate: 0;
+    color: #e3e9df;
+    opacity: 0.48;
+  }
+  .world[data-theme="light"] .header-tools .menu-toggle {
+    color: #3b4950;
+  }
+  .world[data-theme] .header-tools .menu-toggle:before,
+  .world[data-theme] .header-tools .menu-toggle:after {
+    display: none !important;
+  }
+  .world[data-theme] .header-tools .menu-toggle .mobile-burger-icon {
+    width: 23px;
+    height: 23px;
+    stroke-width: 1.7;
+  }
+  .world[data-theme] .header-tools .menu-toggle:hover,
+  .world[data-theme] .header-tools .menu-toggle:focus-visible {
+    opacity: 0.8;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .header .brand h1 {
+    display: none;
+  }
+}
+/* Portrait phone: every control fits; no horizontal effect carousel. */
+@media (max-width: 640px) and (orientation: portrait) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  .world[data-theme] .playground {
+    height: 100dvh;
+    min-height: 0;
+    max-height: 100dvh;
+  }
+  .world[data-theme] .hero {
+    grid-template-rows: minmax(0, 1fr) 40px;
+  }
+  .world[data-theme] .hero-tools {
+    height: 40px;
+    gap: 14px;
+  }
+  .world[data-theme] .die,
+  .world[data-theme] .die > span {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .world[data-theme] .die > span > svg {
+    width: 32px;
+    height: 32px;
+  }
+  .die:after {
+    width: 7px;
+    height: 7px;
+    top: 3px;
+    right: 1px;
+  }
+  .control-deck {
+    gap: 4px;
+  }
+  .control-deck:before {
+    top: -40px;
+  }
+  .world[data-theme] .control-deck .transport {
+    flex: 0 0 104px;
+    min-height: 104px;
+    padding-top: 42px;
+    padding-bottom: 6px;
+    gap: 10px;
+  }
+  .world[data-theme] .primary-pair {
+    gap: 10px;
+  }
+  .world[data-theme] .surprise-button {
+    min-width: 132px;
+    min-height: 48px;
+    height: 48px;
+    font-size: 18px;
+    padding: 6px 9px;
+    gap: 6px;
+    border-width: 2px;
+    border-radius: 17px;
+  }
+  .surprise-button > svg {
+    width: 23px;
+    height: 23px;
+  }
+  .world[data-theme] .play-button {
+    width: 56px;
+    height: 56px;
+    min-height: 56px;
+    flex-basis: 56px;
+    border-width: 2px;
+  }
+  .world[data-theme] .play-button .transport-symbol {
+    width: 33px;
+    height: 33px;
+  }
+  .world[data-theme] .record-button {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+    flex-basis: 40px;
+    border-width: 2px;
+  }
+  .record-button > svg {
+    width: 27px;
+    height: 27px;
+  }
+  .world[data-theme] .context-left .effects-toggle {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    flex-basis: 36px;
+    border-radius: 10px;
+  }
+  .context-left .effects-toggle > .icon {
+    width: 23px;
+    height: 23px;
+  }
+  .context-left {
+    gap: 5px;
+    max-width: 44%;
+  }
+  .context-left .style-context {
+    min-width: 0;
+    max-width: 92px;
+  }
+  .context-right {
+    gap: 6px;
+  }
+  .context-button,
+  .context-right .context-button {
+    min-height: 40px;
+  }
+  .context-button > small {
+    font-size: 9px;
+  }
+  .context-button > strong {
+    font-size: 14px;
+  }
+  .context-button em {
+    font-size: 7px;
+  }
+  .context-button .chord-sequence {
+    font-size: 14px;
+    column-gap: 5px;
+  }
+  .context-right .key-context {
+    min-width: 80px;
+    max-width: 108px;
+  }
+  .world[data-theme] .effects-shell {
+    width: 100%;
+    min-width: 0;
+  }
+  .world[data-theme] .effects-shell .effects {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 44px 44px;
+    gap: 8px;
+    min-height: 112px;
+    height: 112px;
+    max-height: 112px;
+    max-width: 100%;
+    padding: 4px 8px 12px;
+    overflow: visible;
+    touch-action: manipulation;
+    scroll-snap-type: none;
+  }
+  .world[data-theme] .effects-shell .effect-group {
+    display: block;
+    min-width: 0;
+  }
+  .world[data-theme] .effects-shell .effect-pads {
+    grid-template-columns: repeat(4, 44px);
+    gap: 7px;
+    justify-content: center;
+    margin: 0;
+  }
+  .world[data-theme]
+    .effects-shell
+    .effect-group:not(.timed-group)
+    .effect-pads {
+    margin: 0;
+  }
+  .world[data-theme] .effects-shell .timed-group {
+    padding: 0;
+  }
+  .world[data-theme] .effects-shell .timed-group .effect-pads {
+    grid-template-columns: repeat(5, 44px);
+  }
+  .world[data-theme] .effects-shell .effect-pad {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    border-width: 2px;
+    border-radius: 12px;
+    touch-action: manipulation;
+    scroll-snap-align: none;
+  }
+  .world[data-theme] .effects-shell .effect-glyph,
+  .world[data-theme] .effects-shell .effect-glyph > svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .header-tools .menu-toggle {
+    margin-top: max(8px, env(safe-area-inset-top));
+    margin-right: 8px;
+  }
+  .world[data-theme] .context-left .style-context > strong {
+    font-size: 13px;
+    line-height: 1.1;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+  .world[data-theme] .context-left .style-context {
+    max-width: 92px;
+  }
+}
+.mobile-scene-header {
+  display: none;
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .desktop-header {
+    display: none !important;
+  }
+  .world[data-theme] .playground {
+    padding-top: 0 !important;
+    gap: 0;
+  }
+  .world[data-theme] .band {
+    margin-top: 0;
+    padding-top: 0;
+  }
+  .mobile-scene-header {
+    position: absolute;
+    inset: 0 0 auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    z-index: 20;
+    height: 0;
+    pointer-events: none;
+  }
+  .mobile-scene-header .brand,
+  .mobile-scene-header .header-tools {
+    pointer-events: auto;
+  }
+  .world[data-theme] .mobile-scene-header .brand {
+    min-height: 0;
+    gap: 0;
+    animation-name: mobile-brand-bob;
+  }
+  .world[data-theme] .mobile-scene-header .brand-mark {
+    width: 32px;
+    height: 32px;
+    transform: none;
+  }
+  .world[data-theme] .mobile-scene-header .menu-toggle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    margin: 8px 8px 0 0;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0;
+    rotate: 0;
+    opacity: 0.48;
+    color: #e3e9df;
+  }
+  .world[data-theme="light"] .mobile-scene-header .menu-toggle {
+    color: #3b4950;
+  }
+  .world[data-theme] .mobile-scene-header .menu-toggle:before,
+  .world[data-theme] .mobile-scene-header .menu-toggle:after {
+    display: none !important;
+  }
+  .mobile-scene-header .mobile-burger-icon {
+    display: block;
+    width: 23px;
+    height: 23px;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .mobile-scene-header .brand {
+    margin-top: max(8px, env(safe-area-inset-top));
+    margin-left: 8px;
+  }
+}
+/* Mobile panel: main actions, two effect grids, music text at the very bottom. */
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .control-deck {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.28fr);
+    grid-template-rows: auto auto auto;
+    gap: 4px 6px;
+    align-items: center;
+  }
+  .world[data-theme] .control-deck .transport {
+    display: contents;
+  }
+  .world[data-theme] .control-deck .primary-pair {
+    grid-column: 1/-1;
+    grid-row: 1;
+    justify-self: center;
+    min-height: 62px;
+    padding: 2px 0 5px;
+  }
+  .world[data-theme] .control-deck .effects-shell {
+    grid-column: 1/-1;
+    grid-row: 2;
+    width: 100%;
+  }
+  .world[data-theme] .control-deck .transport-context {
+    position: static;
+    inset: auto;
+    transform: none;
+    top: auto;
+    max-width: none;
+    min-width: 0;
+  }
+  .world[data-theme] .control-deck .context-left {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    gap: 5px;
+  }
+  .world[data-theme] .control-deck .context-right {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: end;
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .effects-shell .effects {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    grid-template-rows: auto;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    height: 112px;
+    min-height: 112px;
+    max-height: 112px;
+    padding: 4px 8px 12px;
+    overflow: visible;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-pads {
+    grid-template-columns: repeat(2, 44px);
+    grid-template-rows: 44px 44px;
+    gap: 8px 7px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
+    grid-template-columns: repeat(6, 18.5px);
+    grid-template-rows: 44px 44px;
+    gap: 8px 7px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pad {
+    grid-column: span 2;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(4) {
+    grid-column: 2 / span 2;
+    grid-row: 2;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(5) {
+    grid-column: 4 / span 2;
+    grid-row: 2;
+  }
+}
+/* Mobile: permanent effects | Surprise / Play + Record | temporary effects. */
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .control-deck {
+    grid-template-columns: 86px minmax(0, 1fr) 86px;
+    grid-template-rows: auto auto;
+    gap: 4px 6px;
+    align-items: center;
+  }
+  .world[data-theme] .control-deck .effects-shell,
+  .world[data-theme] .control-deck .effects-shell .effects {
+    display: contents;
+  }
+  .world[data-theme] .control-deck .effect-group {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+  }
+  .world[data-theme] .control-deck .timed-group {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-pads {
+    grid-template-columns: repeat(2, 40px);
+    grid-template-rows: repeat(2, 40px);
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-pad {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 11px;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-glyph,
+  .world[data-theme] .control-deck .effects-shell .effect-glyph > svg {
+    width: 25px;
+    height: 25px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
+    grid-template-columns: repeat(4, 17px);
+    grid-template-rows: repeat(3, 40px);
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pad {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(4) {
+    grid-column: 3 / span 2;
+    grid-row: 2;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(5) {
+    grid-column: 2 / span 2;
+    grid-row: 3;
+  }
+  .world[data-theme] .control-deck .primary-pair {
+    grid-column: 2;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: 50px 36px;
+    grid-template-rows: 44px 50px;
+    gap: 8px 6px;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    padding: 0;
+    align-self: center;
+  }
+  .world[data-theme] .control-deck .surprise-button {
+    grid-column: 1/-1;
+    grid-row: 1;
+    width: 92px;
+    min-width: 0;
+    height: 44px;
+    min-height: 44px;
+    padding: 5px 6px;
+    font-size: 15px;
+    border-radius: 14px;
+  }
+  .world[data-theme] .control-deck .surprise-button > svg {
+    display: none;
+  }
+  .world[data-theme] .control-deck .play-button {
+    grid-column: 1;
+    grid-row: 2;
+    width: 50px;
+    height: 50px;
+    min-height: 50px;
+    flex-basis: 50px;
+  }
+  .world[data-theme] .control-deck .play-button .transport-symbol {
+    width: 30px;
+    height: 30px;
+  }
+  .world[data-theme] .control-deck .record-button {
+    grid-column: 2;
+    grid-row: 2;
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    flex-basis: 36px;
+  }
+  .world[data-theme] .control-deck .record-button > svg {
+    width: 24px;
+    height: 24px;
+  }
+  .world[data-theme] .control-deck .context-left {
+    grid-column: 1/3;
+    grid-row: 2;
+  }
+  .world[data-theme] .control-deck .context-right {
+    grid-column: 2/4;
+    grid-row: 2;
+  }
+  .world[data-fx-panel="false"] .control-deck .primary-pair {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 10px;
+    min-height: 60px;
+    padding: 2px 0 5px;
+  }
+  .world[data-fx-panel="false"] .control-deck .surprise-button {
+    width: 132px;
+    height: 48px;
+    min-height: 48px;
+    font-size: 18px;
+  }
+}
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .control-deck {
+    grid-template-columns: 86px minmax(0, 1fr) 86px;
+    gap: 4px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
+    grid-template-columns: repeat(2, 40px);
+    grid-template-rows: repeat(2, 40px);
+    gap: 6px;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .world[data-fx-panel="true"] .control-deck .primary-pair {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    min-height: 92px;
+    padding: 44px 0 0;
+  }
+  .world[data-fx-panel="true"] .control-deck .surprise-button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 40px;
+    min-height: 40px;
+    padding: 4px 6px;
+    font-size: 15px;
+  }
+  .world[data-fx-panel="true"] .control-deck .play-button {
+    width: 48px;
+    height: 48px;
+    min-height: 48px;
+    flex-basis: 48px;
+  }
+  .world[data-fx-panel="true"] .control-deck .record-button {
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+    flex-basis: 34px;
+  }
+}
+/* Mobile: music text under the stage; permanent FX left, actions over temporary FX. */
+@media (max-width: 640px) and (orientation: portrait) {
+  .world[data-theme] .control-deck {
+    --fx-cell: clamp(36px, calc(100vw / 9), 52px);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: auto 58px auto;
+    gap: 6px;
+    align-items: center;
+  }
+  .world[data-theme] .control-deck .context-left {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    justify-self: start;
+    gap: 4px;
+  }
+  .world[data-theme] .control-deck .context-right {
+    grid-column: 4 / 7;
+    grid-row: 1;
+    justify-self: end;
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .effect-group {
+    grid-column: 1 / 3;
+    grid-row: 2 / 4;
+    justify-self: center;
+    align-self: center;
+  }
+  .world[data-theme] .control-deck .timed-group {
+    grid-column: 3 / 7;
+    grid-row: 3;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-pads {
+    grid-template-columns: repeat(2, var(--fx-cell));
+    grid-template-rows: repeat(2, var(--fx-cell));
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .effects-shell .timed-group .effect-pads {
+    grid-template-columns: repeat(4, var(--fx-cell));
+    grid-template-rows: var(--fx-cell);
+    gap: 6px;
+  }
+  .world[data-theme]
+    .control-deck
+    .effects-shell
+    .timed-group
+    .effect-pad:nth-child(n) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-pad {
+    width: var(--fx-cell);
+    height: var(--fx-cell);
+    min-width: var(--fx-cell);
+    min-height: var(--fx-cell);
+    border-radius: 12px;
+  }
+  .world[data-theme] .control-deck .effects-shell .effect-glyph,
+  .world[data-theme] .control-deck .effects-shell .effect-glyph > svg {
+    width: clamp(23px, calc(var(--fx-cell) * 0.62), 32px);
+    height: clamp(23px, calc(var(--fx-cell) * 0.62), 32px);
+  }
+  .world[data-theme] .control-deck .primary-pair {
+    grid-column: 3 / 7;
+    grid-row: 2;
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: stretch;
+    align-self: center;
+    width: auto;
+    height: 58px;
+    min-height: 58px;
+    padding: 0;
+    gap: 6px;
+  }
+  .world[data-theme] .control-deck .primary-pair > button {
+    position: relative;
+    inset: auto;
+  }
+  .world[data-theme] .control-deck .surprise-button {
+    width: auto;
+    min-width: 0;
+    max-width: 108px;
+    height: 40px;
+    min-height: 40px;
+    flex: 1 1 84px;
+    padding: 4px 5px;
+    gap: 3px;
+    font-size: 14px;
+    border-radius: 14px;
+  }
+  .world[data-theme] .control-deck .surprise-button > svg {
+    width: 16px;
+    height: 16px;
+  }
+  .world[data-theme] .control-deck .play-button {
+    width: 54px;
+    height: 54px;
+    min-height: 54px;
+    flex: 0 0 54px;
+  }
+  .world[data-theme] .control-deck .play-button .transport-symbol {
+    width: 32px;
+    height: 32px;
+  }
+  .world[data-theme] .control-deck .record-button {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    flex: 0 0 36px;
+  }
+  .world[data-fx-panel="false"] .control-deck {
+    grid-template-rows: auto 58px;
+  }
+  .world[data-fx-panel="false"] .control-deck .primary-pair {
+    grid-column: 1 / -1;
+  }
+}
+

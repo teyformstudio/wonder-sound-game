@@ -1,0 +1,135 @@
+{
+  "sources": [
+    {
+      "kit": "hardstyle-1",
+      "part": "kick",
+      "source": "work/drums/source/hardstyle/hardprojectz-383512-preview.mp3",
+      "sha256": "9914ca4d13041e040fe762858aea2e9a64f4e247719d5ebdc0a3cd224c851856",
+      "license": "CC0"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "snare",
+      "source": "work/drums/source/libre/drums/Moderncat 0.1/Snare 7 @Lifeline.wav",
+      "sha256": "8b5203cf898952052e5a89ea9d1d917f658b890f10ed719e46475707b2bb73b6",
+      "license": "CC0"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "clap",
+      "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+      "sha256": "9eeb629263532a3ae972c2696d9fc524ace4bfc66eb36b697654d05408c1bbb6",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "hat",
+      "source": "work/drums/source/uzu-drumkit/hh/10_hh_switchangel.wav",
+      "sha256": "3a6dcb613a4a9955c03ea3270c50c1909acc12ac56a0a355394bafa81a391920",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "open",
+      "source": "work/drums/source/uzu-drumkit/oh/10_oh_switchangel.wav",
+      "sha256": "39b5d5e57e45ae47078438093b632c9b37e03d20b69c73febaaf67e8b860553c",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "crash",
+      "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+      "sha256": "12ac9540212c0570067ce6e63e7a4332223f4aaabb5b2d759ff3074c0361fc39",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-1",
+      "part": "tom",
+      "source": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+      "sha256": "32111742c0573cf86e3081fff9f3cb81b386bf1c10393869fa4f368b5bbb6603",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "kick",
+      "source": "work/drums/source/hardstyle/arctis-389973-preview.mp3",
+      "sha256": "f4afb4cc8a9cc0ff6ebc420542c76fca354fdb9f59b003a3f44e8373e4763950",
+      "license": "CC0"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "snare",
+      "source": "work/drums/source/libre/drums/Moderncat 0.1/Snare 7 @Lifeline.wav",
+      "sha256": "8b5203cf898952052e5a89ea9d1d917f658b890f10ed719e46475707b2bb73b6",
+      "license": "CC0"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "clap",
+      "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+      "sha256": "9eeb629263532a3ae972c2696d9fc524ace4bfc66eb36b697654d05408c1bbb6",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "hat",
+      "source": "work/drums/source/uzu-drumkit/hh/10_hh_switchangel.wav",
+      "sha256": "3a6dcb613a4a9955c03ea3270c50c1909acc12ac56a0a355394bafa81a391920",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "open",
+      "source": "work/drums/source/uzu-drumkit/oh/10_oh_switchangel.wav",
+      "sha256": "39b5d5e57e45ae47078438093b632c9b37e03d20b69c73febaaf67e8b860553c",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "crash",
+      "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+      "sha256": "12ac9540212c0570067ce6e63e7a4332223f4aaabb5b2d759ff3074c0361fc39",
+      "license": "Unlicense"
+    },
+    {
+      "kit": "hardstyle-2",
+      "part": "tom",
+      "source": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+      "sha256": "32111742c0573cf86e3081fff9f3cb81b386bf1c10393869fa4f368b5bbb6603",
+      "license": "Unlicense"
+    }
+  ],
+  "additionalKick": {
+    "url": "https://freesound.org/people/ArcTis/sounds/389973/",
+    "license": "CC0",
+    "format": "public HQ MP3 audition; original WAV requires login"
+  },
+  "hardstyleKick": {
+    "url": "https://freesound.org/people/HardProjectz/sounds/383512/",
+    "license": "CC0",
+    "format": "public HQ MP3 audition; original WAV requires login"
+  },
+  "installedInGame": false,
+  "checks": [
+    {
+      "file": "outputs/drums/candidates/hardstyle-1-v4-groove.wav",
+      "seconds": 14.88,
+      "peak": 0.8799999952316284
+    },
+    {
+      "file": "outputs/drums/candidates/hardstyle-1-v4-hits.wav",
+      "seconds": 13.0,
+      "peak": 0.8799999952316284
+    },
+    {
+      "file": "outputs/drums/candidates/hardstyle-2-v4-groove.wav",
+      "seconds": 14.88,
+      "peak": 0.8799999952316284
+    },
+    {
+      "file": "outputs/drums/candidates/hardstyle-2-v4-hits.wav",
+      "seconds": 13.0,
+      "peak": 0.8799999952316284
+    }
+  ]
+}

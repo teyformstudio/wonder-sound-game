@@ -1,0 +1,983 @@
+[
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl2_rr1.flac",
+    "bytes": 90094,
+    "sha256": "fde168d5cb5e9b1149dbe5b8a47e89b81ce160f1b178db8cff088b72304f45ff"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl3_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/kickmic/kick/kickmic_kick_snoff_vl3_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl3_rr1.flac",
+    "bytes": 97631,
+    "sha256": "4f5ce76c313c39f3f3af340deee3c5d2058632b6d1c6c1aab561d3f2433f30d4"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr1.flac",
+    "bytes": 140891,
+    "sha256": "27b2a5a46b0c361f5712c76f577076270edbb019c9c9df5b4de2d25e853ed52d"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr2.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr2.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/kickmic/kick/kickmic_kick_snoff_vl4_rr2.flac",
+    "bytes": 134265,
+    "sha256": "69b113f5c7ceb4e7479490dab30f3af14b4210a04de92e139a96fab8710d3033"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/snaremic/snare/snaremic_snare_center_vl18.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/snaremic/snare/snaremic_snare_center_vl18.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl18.flac",
+    "bytes": 82576,
+    "sha256": "faea7e6bc82a4f71d769329edc780023f19bd90905427c787bc623b271f13f4d"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/snaremic/snare/snaremic_snare_center_vl26.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/snaremic/snare/snaremic_snare_center_vl26.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl26.flac",
+    "bytes": 88025,
+    "sha256": "0502bc52223f14b111be0f741325faa892f745bd8fc173ec9e960b5c7533c289"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/snaremic/snare/snaremic_snare_center_vl33.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/snaremic/snare/snaremic_snare_center_vl33.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/snaremic/snare/snaremic_snare_center_vl33.flac",
+    "bytes": 106992,
+    "sha256": "ae7a11680bdd83abe3470ff67004c14f95c7ad03eca465113f10ef1495e5f89a"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/snare/mid_snare_center_vl24.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/snare/mid_snare_center_vl24.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_center_vl24.flac",
+    "bytes": 211972,
+    "sha256": "ecb864c8354eadb761c9b77bdbdc1b35294dc73f95e83e4ee50eb4f2b8bda21d"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/snare/mid_snare_center_vl31.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/snare/mid_snare_center_vl31.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_center_vl31.flac",
+    "bytes": 248155,
+    "sha256": "8829bb069e3b501d583c3adb15b52b6cf04c02de4ce6b333ce94a92b65c966b4"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/snare/mid_snare_rimshot_vl7.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/snare/mid_snare_rimshot_vl7.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_rimshot_vl7.flac",
+    "bytes": 304273,
+    "sha256": "e77d8b652a7efd23f7ff2d7887f933b7db231ea3571d1a3b16103fc73116f6ec"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/snare/mid_snare_rimshot_vl10.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/snare/mid_snare_rimshot_vl10.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/snare/mid_snare_rimshot_vl10.flac",
+    "bytes": 290162,
+    "sha256": "18de2922c3433c7f96e8ff520dcd529875d4e05b0bf83faaa87098c3f8a92189"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_closed_vl2_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_closed_vl2_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl2_rr1.flac",
+    "bytes": 83468,
+    "sha256": "ca9a6b1ce1d274c329a987e21f22d34a9001bb1869d53f5b00cc88c0128199a3"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_closed_vl3_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_closed_vl3_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl3_rr1.flac",
+    "bytes": 96320,
+    "sha256": "5a747638b0acb5dc42f2e68c61b29085a489af524bdd5da180cb1de542e1bad1"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_closed_vl4_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_closed_vl4_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr1.flac",
+    "bytes": 122698,
+    "sha256": "f4b91973f55cbfc1e424e494cb4a2e15c779967cfa4b7d28c6440337984bd440"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_closed_vl4_rr2.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_closed_vl4_rr2.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_closed_vl4_rr2.flac",
+    "bytes": 120365,
+    "sha256": "ef8cca9e89507fc69738062fcba478fc037e7220c47e040be1298f877e78c402"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_open_vl3_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_open_vl3_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_open_vl3_rr1.flac",
+    "bytes": 1187356,
+    "sha256": "58302f8eabd04050ddb00d0f6ba907edb7996a7d36ce437e98494eec3ae9da69"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/hh/mid_hh_open_vl4_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/hh/mid_hh_open_vl4_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/hh/mid_hh_open_vl4_rr1.flac",
+    "bytes": 1493113,
+    "sha256": "006556df13c01419b77fc0c734f9b5db79ad2a007610225ff56c9e12b1b5fd70"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/crash/mid_crash_crash_vl2_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/crash/mid_crash_crash_vl2_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl2_rr1.flac",
+    "bytes": 1609725,
+    "sha256": "6e51e885a3f0fa3bfbad1349526e3781aefae4063f36691185bc176fad3ce588"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/crash/mid_crash_crash_vl3_rr1.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/crash/mid_crash_crash_vl3_rr1.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl3_rr1.flac",
+    "bytes": 1832655,
+    "sha256": "0469cb31e5228e084d839e425f76efaea093bc18b23fa3fe405d26705182024d"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/crash/mid_crash_crash_vl3_rr2.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/crash/mid_crash_crash_vl3_rr2.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/crash/mid_crash_crash_vl3_rr2.flac",
+    "bytes": 1785775,
+    "sha256": "69922376a3428e169bc88299e11051e447b1ce150fdc89d9aa2e3ff759178e69"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/ltom/mid_ltom_center_vl10.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/ltom/mid_ltom_center_vl10.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/ltom/mid_ltom_center_vl10.flac",
+    "bytes": 456263,
+    "sha256": "1ff32c7954cae8c4842fca6b1f229924d3aec1b8261d5f007a15a87588a59472"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/ltom/mid_ltom_center_vl14.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/ltom/mid_ltom_center_vl14.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/ltom/mid_ltom_center_vl14.flac",
+    "bytes": 577393,
+    "sha256": "2ab8978ecfa614f6daba09d55e259375f60f0716f5827f4e40c9cc23a95c40a3"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/htom/mid_htom_center_vl10.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/htom/mid_htom_center_vl10.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/htom/mid_htom_center_vl10.flac",
+    "bytes": 246326,
+    "sha256": "2c9be5002caa183582fe13bad7dc61fdf08e70e22d4d1cef8d1a050dc5498ead"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "Samples/mid/htom/mid_htom_center_vl15.flac",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/Samples/mid/htom/mid_htom_center_vl15.flac",
+    "local": "work/drums/source/virtuosity_drums/Samples/mid/htom/mid_htom_center_vl15.flac",
+    "bytes": 267485,
+    "sha256": "1b3a76d5ec7d64bc50576ca64ee71a2008ef404a2b1a4d34e6ee7320958e7698"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/10_bd_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/10_bd_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/10_bd_switchangel.wav",
+    "bytes": 81224,
+    "sha256": "394b81ccb31433bd1271e885d72a96ba7cc6cfa60a07b4358f9834b7adf4d455"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/11_bd_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/11_bd_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/11_bd_mot4i.wav",
+    "bytes": 26810,
+    "sha256": "60dc230b83a1d5c572f8481d56eb64306c6c3840d95e00013b0099426951cefc"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/14_bd_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/14_bd_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/14_bd_switchangel.wav",
+    "bytes": 58670,
+    "sha256": "0b1f27603fbb0e07cd94affb23a1deefdab78bc5dc926304726f56c4fed1f792"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/17_bd_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/17_bd_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/17_bd_switchangel.wav",
+    "bytes": 193988,
+    "sha256": "484a91b09ef6dd9df53427009a5f2e73c9a59b8749f522349bfb3ad8222feeb2"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "sd/11_sd_switchangel_3.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/sd/11_sd_switchangel_3.wav",
+    "local": "work/drums/source/uzu-drumkit/sd/11_sd_switchangel_3.wav",
+    "bytes": 25478,
+    "sha256": "5307a0eb6047e45545828a788dcad90acc564f358119fb52e773774ecd5b03e4"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "sd/13_sd_switchangel_2.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/sd/13_sd_switchangel_2.wav",
+    "local": "work/drums/source/uzu-drumkit/sd/13_sd_switchangel_2.wav",
+    "bytes": 39206,
+    "sha256": "0ad80b996ad60efea1c52ee06210d9630766e406e9dda6826395e0c8e9cea6ff"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "cp/10_cp_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/cp/10_cp_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+    "bytes": 80726,
+    "sha256": "9eeb629263532a3ae972c2696d9fc524ace4bfc66eb36b697654d05408c1bbb6"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "cp/11_cp_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/cp/11_cp_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/cp/11_cp_mot4i.wav",
+    "bytes": 20854,
+    "sha256": "bb34cbef5a1d401acb0c9c00f61dc33041ca67dbf33e8060a4a2b8e5548dcdde"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "hh/10_hh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/hh/10_hh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/hh/10_hh_switchangel.wav",
+    "bytes": 30956,
+    "sha256": "3a6dcb613a4a9955c03ea3270c50c1909acc12ac56a0a355394bafa81a391920"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "hh/11_hh_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/hh/11_hh_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/hh/11_hh_mot4i.wav",
+    "bytes": 6412,
+    "sha256": "2d5985bbc2a25a5fcd43a67090179d375d021d154894b16e547ddda67efab310"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "hh/13_hh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/hh/13_hh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/hh/13_hh_switchangel.wav",
+    "bytes": 7850,
+    "sha256": "cb4eccc9840f14ff38d158ac32ee1fc8d1b17d0b6c1c6eb6b60f34818204ca68"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "oh/10_oh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/oh/10_oh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/oh/10_oh_switchangel.wav",
+    "bytes": 136590,
+    "sha256": "39b5d5e57e45ae47078438093b632c9b37e03d20b69c73febaaf67e8b860553c"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "oh/12_oh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/oh/12_oh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/oh/12_oh_switchangel.wav",
+    "bytes": 33082,
+    "sha256": "9b3190a50c5d7b17ee9a74562851c2dc2a8778801f83095202c078cde975345c"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "cr/10_cr_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/cr/10_cr_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+    "bytes": 75812,
+    "sha256": "12ac9540212c0570067ce6e63e7a4332223f4aaabb5b2d759ff3074c0361fc39"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "cr/11_cr_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/cr/11_cr_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/cr/11_cr_mot4i.wav",
+    "bytes": 352878,
+    "sha256": "0fd8dfeb7eccee5aad90154b25547ab4fa17ce09b8d187cb903fdc6a4edb6323"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "lt/10_lt_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/lt/10_lt_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+    "bytes": 156314,
+    "sha256": "32111742c0573cf86e3081fff9f3cb81b386bf1c10393869fa4f368b5bbb6603"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "mt/10_mt_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/mt/10_mt_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/mt/10_mt_mot4i.wav",
+    "bytes": 81626,
+    "sha256": "548dc1476842698008678e9859a3527e8cb88917ce1d17bb9769d7534ef91ebf"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "bd8/BD5050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5050.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/bd8/BD5050.WAV",
+    "bytes": 132346,
+    "sha256": "2ca93cd7a3b19f6ec7fe26fefe51b89de69b7be7a87047ffc8ecd396064a8504"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "bd8/BD7550.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD7550.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/bd8/BD7550.WAV",
+    "bytes": 132346,
+    "sha256": "44dc338b85c2605c6b75465d1d208f4cf58e440a25118fcac64033590a59ca0a"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "sd8/SD5050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5050.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/sd8/SD5050.WAV",
+    "bytes": 44146,
+    "sha256": "6dcbf8acd5cee6d6b7955d26c6b57d8ca413f1ae1c7caafaaec780d83f08d712"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "sd8/SD7550.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD7550.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/sd8/SD7550.WAV",
+    "bytes": 44146,
+    "sha256": "df1bbf736f5c0099d0f6d78305a5930353ff5e77a012fedafb7da6c99e68168f"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "cp8/CP.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cp8/CP.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/cp8/CP.WAV",
+    "bytes": 176446,
+    "sha256": "376429bb81cb48d1f392a11cd066c32ffb7883d445b2488704ea52e46bb08286"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "ch8/CH.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ch8/CH.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/ch8/CH.WAV",
+    "bytes": 22094,
+    "sha256": "c9f30ff2b4d73b03f41960e504e03c54e9a59697af666fe4d155bab9cd1ccae6"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "oh8/OH50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH50.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/oh8/OH50.WAV",
+    "bytes": 44146,
+    "sha256": "84ae3220fab2396380fb6ba6032bcec7c55a6d3f621d30a13c11fdeaa099aff7"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "cy8/CY5050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5050.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/cy8/CY5050.WAV",
+    "bytes": 220546,
+    "sha256": "3aad28641774c1e7a5502f40ec76d1b219192631547e308ce74c6d4a1c5e70a0"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "mt8/MT50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT50.WAV",
+    "local": "work/drums/source/sounds-tr808-fischer/mt8/MT50.WAV",
+    "bytes": 88246,
+    "sha256": "81bbc63110a21c5d1ff28572734f2969f96db9a2ca7e304e52b4f808de905927"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/LICENSE",
+    "local": "work/drums/source/virtuosity_drums/LICENSE",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "repository": "sfzinstruments/virtuosity_drums",
+    "commit": "9f04cf9a734527edfbb0a4eee1f674e45bbf71bc",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/README.md",
+    "local": "work/drums/source/virtuosity_drums/README.md",
+    "bytes": 2312,
+    "sha256": "53e3b1fecbbc9b71db173543b6204251b9f2363dac036aaaa7db3da7091b781a"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/LICENSE",
+    "local": "work/drums/source/uzu-drumkit/LICENSE",
+    "bytes": 1211,
+    "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/README.md",
+    "local": "work/drums/source/uzu-drumkit/README.md",
+    "bytes": 462,
+    "sha256": "5300bc781fc8e6122e032e29deb18f1119ff0ec4260206c1c1ca7d4e904bbb68"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/LICENSE",
+    "local": "work/drums/source/sounds-tr808-fischer/LICENSE",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "repository": "tidalcycles/sounds-tr808-fischer",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/README.md",
+    "local": "work/drums/source/sounds-tr808-fischer/README.md",
+    "bytes": 8221,
+    "sha256": "9fd714352f477768fc6120d2225c9f1fb2a452e88ba337c9f8d896c6927682e1"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/15_bd_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/15_bd_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/15_bd_switchangel.wav",
+    "bytes": 57610,
+    "sha256": "3e708d2b0d6839b8da25b24c575d4442023fbf20c669c23f3a92fcdb8dcdb0e4"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "bd/16_bd_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/bd/16_bd_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/bd/16_bd_switchangel.wav",
+    "bytes": 34262,
+    "sha256": "d26bede0c7bf89cd6d2462fe4c72480f701969c7326dcec2f8003f47722e2c9b"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "sd/12_sd_switchangel_2.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/sd/12_sd_switchangel_2.wav",
+    "local": "work/drums/source/uzu-drumkit/sd/12_sd_switchangel_2.wav",
+    "bytes": 13490,
+    "sha256": "bd733c4a34f61b8ba422b614e7539a2ae0919fee53c6372bdd518ba731603ede"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "sd/14_sd.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/sd/14_sd.wav",
+    "local": "work/drums/source/uzu-drumkit/sd/14_sd.wav",
+    "bytes": 29298,
+    "sha256": "7781e21925e5975d82bb2acf5b893994b644bb795a34fc5fe26b715218546071"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "hh/12_hh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/hh/12_hh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/hh/12_hh_switchangel.wav",
+    "bytes": 10470,
+    "sha256": "f40626542342618371b5309285f527a6f22b909d04a209cbce76f9337f800d71"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "hh/14_hh_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/hh/14_hh_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/hh/14_hh_mot4i.wav",
+    "bytes": 91322,
+    "sha256": "cc89486bde328769d3d8ebcddf717c358e71edf3d4e6a8b162e7243cf7b61458"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "oh/11_oh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/oh/11_oh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/oh/11_oh_switchangel.wav",
+    "bytes": 77240,
+    "sha256": "bd3221c4f1acd1f76553aa5a5601bd206feb4271a4fce61325e9f3abfebd7378"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "oh/13_oh_switchangel.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/oh/13_oh_switchangel.wav",
+    "local": "work/drums/source/uzu-drumkit/oh/13_oh_switchangel.wav",
+    "bytes": 41036,
+    "sha256": "42dde17db7a39454c96726191df33734a1a8c197950b90bbd413746594673045"
+  },
+  {
+    "repository": "tidalcycles/uzu-drumkit",
+    "commit": "2f3e05c70ab4d73ad053a1467adec89bd27377a0",
+    "path": "ht/10_ht_mot4i.wav",
+    "url": "https://raw.githubusercontent.com/tidalcycles/uzu-drumkit/2f3e05c70ab4d73ad053a1467adec89bd27377a0/ht/10_ht_mot4i.wav",
+    "local": "work/drums/source/uzu-drumkit/ht/10_ht_mot4i.wav",
+    "bytes": 72906,
+    "sha256": "8fecf73acc5c7f2336b3176ca4b32f59ab54d941bd6835bae43c5a3a9dfc31b2"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Kick 1 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Kick%201%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Kick 1 @Lifeline.wav",
+    "bytes": 85788,
+    "sha256": "52f06282b92455495a2c8955e80853d84c8e858a73826d9901c4279c0d73860c"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Kick 2 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Kick%202%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Kick 2 @Lifeline.wav",
+    "bytes": 62920,
+    "sha256": "d0179e974c75c0fa67265f1fd8925e23f98c4c86980697b6fbe9bc8d6e61afca"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Kick 3 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Kick%203%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Kick 3 @Lifeline.wav",
+    "bytes": 42000,
+    "sha256": "975e0bc265842fc2570070faa4ca82b793cc929f6e22e6c4a69b0973602c15c7"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 1 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%201%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 1 @Lifeline.wav",
+    "bytes": 20360,
+    "sha256": "dc122d4225b2352399da6f60c8e9c36b94bb6aa567b1634051eaa4b128983e60"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 10 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%2010%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 10 @Lifeline.wav",
+    "bytes": 16176,
+    "sha256": "0263281ba8fdee37b4e1b5f2a5386cee31d3bf5436dd9e696939054d69f1d8b1"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 11 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%2011%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 11 @Lifeline.wav",
+    "bytes": 30260,
+    "sha256": "e220c5ad09dcf88f91be3a6b0f99c86cda600f87de32b646044cd6f73479dd13"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 12 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%2012%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 12 @Lifeline.wav",
+    "bytes": 33724,
+    "sha256": "664c9f975ed73963062fb359f13e25e9ed56662a37935a3b1cdf6b6c49b26192"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 2 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%202%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 2 @Lifeline.wav",
+    "bytes": 50500,
+    "sha256": "5dfd4ab3183490574a77b0200cff882d6419b17a1a8779d082f7d844d1146d7c"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 3 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%203%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 3 @Lifeline.wav",
+    "bytes": 34660,
+    "sha256": "9ba8fc4e6a2db0edbcd4a570230319ec1b8b2d61d3c4a15f77e74eab6e6d4f31"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 4 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%204%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 4 @Lifeline.wav",
+    "bytes": 62000,
+    "sha256": "b1bb7b766824417e6282bddfe70b7d4e1de21e683303ea8167960b4f671b1bd1"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 5 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%205%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 5 @Lifeline.wav",
+    "bytes": 50360,
+    "sha256": "9da955aeae116d2045a14b6c90d1911f98946d6d4bf18eb6a4fcbf4d3a03fed5"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 6 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%206%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 6 @Lifeline.wav",
+    "bytes": 71244,
+    "sha256": "710df5d23c6903601d3f253515ab4fcd8d0b4535f7039b2eafd81cef41fdab07"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 7 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%207%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 7 @Lifeline.wav",
+    "bytes": 34440,
+    "sha256": "8b5203cf898952052e5a89ea9d1d917f658b890f10ed719e46475707b2bb73b6"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 8 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%208%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 8 @Lifeline.wav",
+    "bytes": 21908,
+    "sha256": "749fb9d2d98800465b61600484fcd138f1c9e0d74756dbe6c6c0af6c23c686e8"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/Moderncat 0.1/Snare 9 @Lifeline.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat%200.1/Snare%209%20%40Lifeline.wav",
+    "local": "work/drums/source/libre/drums/Moderncat 0.1/Snare 9 @Lifeline.wav",
+    "bytes": 19008,
+    "sha256": "e094601c30738b1e179c2d6eea1a2e2af08735c8f8b045b66b41648ef0c5e639"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 4 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%204%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 4 @TeaBoi.wav",
+    "bytes": 57448,
+    "sha256": "b8b834a57d9a4298cb6f049e919fcae6af21bc98a91575dbec233a1c4f82dcdc"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 7 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%207%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 7 @TeaBoi.wav",
+    "bytes": 106600,
+    "sha256": "db9efa40e7549ce48d5e576d16b65b3ad36227a7403f941c2ec116fce0cb6e06"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 10 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%2010%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 10 @TeaBoi.wav",
+    "bytes": 110696,
+    "sha256": "6403de15f82764eff992d1c55c695b393fc614ae3eae511c4fcc02632a3d3d39"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 12 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%2012%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 12 @TeaBoi.wav",
+    "bytes": 110696,
+    "sha256": "0b156c5793d5716d241d08c4d52b4243f21a70cfd560a8d459a7e71658815da7"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 16 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%2016%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 16 @TeaBoi.wav",
+    "bytes": 82024,
+    "sha256": "f743ef14541c9da7a0b0c86c76fb1cb4ff4b7c25659c37431c3f66005db976c1"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 21 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%2021%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 21 @TeaBoi.wav",
+    "bytes": 102468,
+    "sha256": "47416cfd3bed90d682b7d2960e190e03e4862be9b8c949ac94fe0d6304af26f9"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/stomp kick 25 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/stomp%20kick%2025%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/stomp kick 25 @TeaBoi.wav",
+    "bytes": 111294,
+    "sha256": "3b2430d094a4559913c31e34c1e8570d41ee1926e63be0b683151aebf0f93394"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/Deep Kick 2 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/Deep%20Kick%202%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/Deep Kick 2 @TeaBoi.wav",
+    "bytes": 192044,
+    "sha256": "9a5126a2aaa36ab93bc512556e998cee9edddadc80d21a87be0d6f4faf630038"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/Deep Kick 4 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/Deep%20Kick%204%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/Deep Kick 4 @TeaBoi.wav",
+    "bytes": 192044,
+    "sha256": "a2dc243101ecadca33bb6bc2a68e4b79f22b25d3f0acd33086232f0699558b67"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/kicks/Deep Kick 6 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/kicks/Deep%20Kick%206%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/kicks/Deep Kick 6 @TeaBoi.wav",
+    "bytes": 30248,
+    "sha256": "d48936b91c1585c9462733c637c90af4c574cf8431eb732ee060c40f3f17faac"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 1 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%201%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 1 @TeaBoi.wav",
+    "bytes": 269560,
+    "sha256": "a975f21213c78c946bbd5114bdefe71f415d60d6f7e0eb631d0ad11ff20a7f17"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 4 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%204%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 4 @TeaBoi.wav",
+    "bytes": 216312,
+    "sha256": "1ef4c451e7d8c20eb8840356aa4600cbe040e1e003917d8c3e0bf03306bae8b9"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 8 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%208%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 8 @TeaBoi.wav",
+    "bytes": 31364,
+    "sha256": "30cdb955a432d0260dcad8bd9b1edc95cebe59227ae93069860855ed48371994"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 12 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2012%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 12 @TeaBoi.wav",
+    "bytes": 34124,
+    "sha256": "b9765ed86a55b07477e6a2943ad55b7712a1e3a42104b1f23e8982355c6cbbc7"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 15 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2015%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 15 @TeaBoi.wav",
+    "bytes": 36260,
+    "sha256": "1f916d9c2f6d6de318fe84b9fb94a03030786a4e07175c639cfa637e7d139d12"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 22 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2022%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 22 @TeaBoi.wav",
+    "bytes": 33892,
+    "sha256": "33eebba446e6e5d9b371858d6f25c4971f813fef19694b00c22d3deebf81990d"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 25 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2025%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 25 @TeaBoi.wav",
+    "bytes": 32708,
+    "sha256": "437efed3c5f866d1c81cd207da97439c6f3b81f4e66012f58ee5124e3cf67676"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 30 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2030%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 30 @TeaBoi.wav",
+    "bytes": 113172,
+    "sha256": "e695b12d29f8d6ac3d606cc02ec1e785239d789ddc1f819085f01dc224d72793"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 33 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2033%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 33 @TeaBoi.wav",
+    "bytes": 118676,
+    "sha256": "c13757db959b7901ea014657cb43a2459ccfdde9b30a053b3383c91f829cb4bd"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/snares/snare 37 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/snares/snare%2037%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/snares/snare 37 @TeaBoi.wav",
+    "bytes": 221556,
+    "sha256": "6423d8715c34677862a24fe5350f37ab846d2c2e877f9d6d3cbec66799b29933"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/claps/trap clap 1 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/claps/trap%20clap%201%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/claps/trap clap 1 @TeaBoi.wav",
+    "bytes": 31580,
+    "sha256": "f48acf3c3c480a99ffa5453c3a7fb46ce2f6299225e256fe85185c0c3114c77f"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/claps/trap clap 2 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/claps/trap%20clap%202%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/claps/trap clap 2 @TeaBoi.wav",
+    "bytes": 25452,
+    "sha256": "d2407f708ced55f8c10ebc0519e08a275ae83da4ae3a76fcbf01e1e94d7112fe"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/claps/trap clap 3 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/claps/trap%20clap%203%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/claps/trap clap 3 @TeaBoi.wav",
+    "bytes": 53352,
+    "sha256": "26cd8dc3f1eb8facdb47d659f535144d5bce29da05a660e84b98dc8a2d7441a1"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/claps/trap clap 4 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/claps/trap%20clap%204%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/claps/trap clap 4 @TeaBoi.wav",
+    "bytes": 132532,
+    "sha256": "8dec59207144cf9db8d682d80a3399fd70a037bf85307282370ea68c3c246040"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/hi hats/ch 3 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/hi%20hats/ch%203%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/hi hats/ch 3 @TeaBoi.wav",
+    "bytes": 11476,
+    "sha256": "c3463c50c8df5a15d7a9a742004edffeaafdb0fbdb1b5103944c965da718896d"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/hi hats/ch 6 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/hi%20hats/ch%206%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/hi hats/ch 6 @TeaBoi.wav",
+    "bytes": 32204,
+    "sha256": "1929e8837d0c18a205d9233d61fb300cccc917d5cf8c6e20497b840074f17fc9"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/hi hats/ch 9 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/hi%20hats/ch%209%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/hi hats/ch 9 @TeaBoi.wav",
+    "bytes": 38014,
+    "sha256": "7713fe783a2762c30f27a569da39b7dd6536b6a6af2ed4c69223d99cb8d1fb69"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "drums/one shot/hi hats/Open Hat 1 @TeaBoi.wav",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/drums/one%20shot/hi%20hats/Open%20Hat%201%20%40TeaBoi.wav",
+    "local": "work/drums/source/libre/drums/one shot/hi hats/Open Hat 1 @TeaBoi.wav",
+    "bytes": 87706,
+    "sha256": "009aaf04b32fb3d0d73f0f5d46ecbf7a9c9dc3ec1d7c1a46ffade194a9e837e5"
+  },
+  {
+    "repository": "TheSmallTeaBoi/the-libre-sample-pack",
+    "commit": "23c02341707128162fc875e622f41b6af921fed3",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/TheSmallTeaBoi/the-libre-sample-pack/23c02341707128162fc875e622f41b6af921fed3/README.md",
+    "local": "work/drums/source/libre/README.md",
+    "bytes": 1571,
+    "sha256": "f6dd327cbf88a406df0c960add01e1658c22becb4a5a3738b37c0b859d0a1592"
+  }
+]

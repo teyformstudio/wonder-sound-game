@@ -1,0 +1,182 @@
+/* Финальная композиция: сцена без верхней шапки, подсказки живут внизу. */
+.stage {
+  width: min(1220px, calc(100% - 32px));
+  min-height: 100svh;
+  grid-template-rows: minmax(300px, 1fr) auto auto auto auto;
+  gap: 6px;
+  padding: 10px 0 9px;
+}
+
+.info-strip {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.app-hint,
+.key-hint,
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid rgba(59, 34, 80, 0.78);
+  border-radius: 999px;
+  background: rgba(255, 247, 232, 0.9);
+  box-shadow: 0 2px 0 rgba(59, 34, 80, 0.76);
+  color: var(--ink);
+}
+.app-hint {
+  gap: 5px;
+  padding: 2px 9px 2px 3px;
+  font-family: var(--display);
+  font-size: 11px;
+}
+.hint-logo {
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+.hint-logo svg { display: block; width: 100%; height: 100%; }
+.key-hint {
+  min-height: 30px;
+  gap: 6px;
+  padding: 3px 9px;
+  cursor: pointer;
+}
+.key-hint span {
+  color: #856c92;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.key-hint strong { font-family: var(--display); font-size: 12px; font-weight: 600; }
+.key-hint i { font-style: normal; font-size: 14px; transition: transform 180ms ease; }
+.key-hint:hover i { transform: rotate(45deg); }
+.language-switch {
+  gap: 2px;
+  min-height: 30px;
+  padding: 3px;
+  cursor: pointer;
+}
+.language-switch span {
+  display: grid;
+  min-width: 31px;
+  height: 21px;
+  place-items: center;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 900;
+}
+.language-switch .is-current { background: var(--sun); }
+
+/* Отдельный цвет эффектов — бирюзовая DJ-панель вместо фиолетовой. */
+.effects-dock {
+  border-color: #062d35;
+  background:
+    radial-gradient(circle at 14% -20%, rgba(146, 255, 229, 0.27), transparent 38%),
+    linear-gradient(155deg, rgba(18, 103, 112, 0.98), rgba(6, 48, 58, 0.99));
+  box-shadow: 0 6px 0 #062d35, 0 15px 40px rgba(4, 30, 37, 0.28);
+}
+.effects-dock .potion-group-label { color: #d9fff8; }
+.effects-dock .potion-group-label small { color: #9ceedd; }
+.effects-dock .timed-group { border-left-color: rgba(201, 255, 243, 0.3); }
+.effects-dock .potion {
+  min-width: 98px;
+  min-height: 91px;
+  padding: 4px 6px 1px;
+}
+.effects-dock .potion-glass {
+  width: 70px;
+  height: 70px;
+  border-width: 3px;
+  border-radius: 21px 21px 29px 29px;
+  box-shadow: 0 4px 0 #062d35;
+}
+.effects-dock .potion-glass svg { width: 39px; height: 39px; }
+.effects-dock .potion-name,
+.effects-dock .timed .potion-name { font-size: 14px; }
+.effects-dock .potion-count {
+  top: -3px;
+  right: 6px;
+  width: 25px;
+  height: 25px;
+  border-color: #062d35;
+  font-size: 11px;
+}
+
+@media (max-width: 1040px) {
+  .effects-dock .potion { min-width: 74px; min-height: 80px; }
+  .effects-dock .potion-glass { width: 59px; height: 59px; }
+  .effects-dock .potion-glass svg { width: 33px; height: 33px; }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name { font-size: 12px; }
+}
+
+@media (max-width: 760px) {
+  .stage {
+    width: calc(100% - 20px);
+    min-height: 100svh;
+    grid-template-rows: auto auto auto auto auto;
+    padding-top: 7px;
+  }
+  .info-strip { flex-wrap: wrap; gap: 5px; }
+  .app-hint { font-size: 10px; }
+  .key-hint strong { font-size: 11px; }
+  .effects-dock .potion { min-width: 0; min-height: 68px; }
+  .effects-dock .potions { width: auto; min-width: 0; flex: 1; }
+  .effects-dock .potion-group-label { width: 62px; }
+  .effects-dock .potion-glass { width: 51px; height: 51px; }
+  .effects-dock .potion-glass svg { width: 29px; height: 29px; }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name { font-size: 10px; }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .stage {
+    min-height: 100svh;
+    grid-template-rows: minmax(110px, 1fr) auto auto auto auto;
+    padding: 4px 0;
+    gap: 3px;
+  }
+  .info-strip { min-height: 26px; gap: 5px; }
+  .app-hint { padding-top: 1px; padding-bottom: 1px; font-size: 9px; }
+  .hint-logo { width: 20px; height: 20px; }
+  .key-hint, .language-switch { min-height: 25px; }
+  .key-hint { padding: 2px 7px; }
+  .language-switch span { min-width: 27px; height: 18px; }
+  .effects-dock { padding: 4px 7px; }
+  .effects-dock .potion { min-width: 53px; min-height: 57px; }
+  .effects-dock .potion-glass { width: 48px; height: 48px; }
+  .effects-dock .potion-glass svg { width: 27px; height: 27px; }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name { font-size: 9px; }
+  .effects-dock .potion-group-label,
+  .effects-dock .potion-group-label small { font-size: 7px; }
+}
+
+@media (orientation: landscape) and (max-height: 380px) {
+  .stage { grid-template-rows: minmax(95px, 1fr) auto auto auto auto; }
+  .effects-dock .potion { min-height: 50px; }
+  .effects-dock .potion-glass { width: 46px; height: 46px; }
+  .effects-dock .potion-glass svg { width: 26px; height: 26px; }
+  .info-strip { min-height: 23px; }
+  .app-hint { display: none; }
+}
+
+@media (orientation: landscape) and (max-width: 620px) {
+  .effects-dock .potion-group-label { width: 35px; }
+  .effects-dock .potion-group-label,
+  .effects-dock .potion-group-label small { font-size: 6px; }
+  .effects-dock .potion { min-width: 46px; padding-left: 0; padding-right: 0; }
+  .effects-dock .potion-tray { gap: 5px; }
+  .effects-dock .timed-group { padding-left: 4px; }
+}
+
+@media (max-width: 380px) {
+  .effects-dock .potion-group-label { width: 50px; }
+  .effects-dock .potions { width: auto; min-width: 0; }
+  .effects-dock .potion { padding-left: 1px; padding-right: 1px; }
+}

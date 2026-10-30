@@ -1,0 +1,508 @@
+{
+  "acoustic": {
+    "kick": {
+      "hard": [
+        "acoustic/kick-1.wav",
+        "acoustic/kick-2.wav"
+      ],
+      "soft": [
+        "acoustic/kick-soft-1.wav"
+      ]
+    },
+    "snare": {
+      "hard": [
+        "acoustic/snare-1.wav"
+      ],
+      "soft": [
+        "acoustic/snare-soft-1.wav",
+        "acoustic/snare-soft-2.wav"
+      ]
+    },
+    "clap": {
+      "hard": [
+        "acoustic/clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "acoustic/hat-1.wav",
+        "acoustic/hat-2.wav"
+      ],
+      "soft": [
+        "acoustic/hat-soft-1.wav"
+      ]
+    },
+    "open": {
+      "hard": [
+        "acoustic/open-1.wav"
+      ],
+      "soft": [
+        "acoustic/open-soft-1.wav"
+      ]
+    },
+    "crash": {
+      "hard": [
+        "acoustic/crash-1.wav",
+        "acoustic/crash-2.wav"
+      ],
+      "soft": [
+        "acoustic/crash-soft-1.wav"
+      ]
+    },
+    "tom": {
+      "hard": [
+        "acoustic/tom-1.wav"
+      ],
+      "soft": [
+        "acoustic/tom-soft-1.wav"
+      ]
+    }
+  },
+  "trap": {
+    "kick": {
+      "hard": [
+        "trap/approved-kick.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "trap/approved-snare.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "trap/approved-clap.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "trap/approved-hat.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "trap/approved-open.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "trap/approved-crash.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "trap/approved-tom.wav"
+      ],
+      "soft": []
+    }
+  },
+  "dnb": {
+    "kick": {
+      "hard": [
+        "dnb/kick-1.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "dnb/snare-1.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "dnb/clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "dnb/hat-1.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "dnb/open-1.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "dnb/crash-1.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "dnb/tom-1.wav"
+      ],
+      "soft": []
+    }
+  },
+  "dubstepA": {
+    "kick": {
+      "soft": [],
+      "hard": [
+        "dubstepA/kick.wav"
+      ]
+    },
+    "snare": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/snare.wav"
+      ]
+    },
+    "clap": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/clap.wav"
+      ]
+    },
+    "hat": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/hat.wav"
+      ]
+    },
+    "open": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/open.wav"
+      ]
+    },
+    "crash": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/crash.wav"
+      ]
+    },
+    "tom": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/tom.wav"
+      ]
+    }
+  },
+  "dubstepB": {
+    "kick": {
+      "soft": [],
+      "hard": [
+        "dubstepB/kick.wav"
+      ]
+    },
+    "snare": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/snare.wav"
+      ]
+    },
+    "clap": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/clap.wav"
+      ]
+    },
+    "hat": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/hat.wav"
+      ]
+    },
+    "open": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/open.wav"
+      ]
+    },
+    "crash": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/crash.wav"
+      ]
+    },
+    "tom": {
+      "soft": [],
+      "hard": [
+        "dubstep-shared/tom.wav"
+      ]
+    }
+  },
+  "house": {
+    "kick": {
+      "hard": [
+        "house/kick-1.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "house/snare-1.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "house/clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "house/hat-1.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "house/open-1.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "house/crash-1.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "house/tom-1.wav"
+      ],
+      "soft": []
+    }
+  },
+  "punchy": {
+    "kick": {
+      "hard": [
+        "punchy/kick-1.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "punchy/snare-1.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "punchy/clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "punchy/hat-1.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "punchy/open-1.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "punchy/crash-1.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "punchy/tom-1.wav"
+      ],
+      "soft": []
+    }
+  },
+  "rock": {
+    "kick": {
+      "hard": [
+        "acoustic/rock-kick-1.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "acoustic/rock-snare-1.wav",
+        "acoustic/rock-snare-2.wav"
+      ],
+      "soft": [
+        "acoustic/rock-snare-soft-1.wav"
+      ]
+    },
+    "clap": {
+      "hard": [
+        "acoustic/rock-clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "acoustic/rock-hat-1.wav",
+        "acoustic/rock-hat-2.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "acoustic/rock-open-1.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "acoustic/rock-crash-1.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "acoustic/rock-tom-1.wav"
+      ],
+      "soft": [
+        "acoustic/rock-tom-soft-1.wav"
+      ]
+    }
+  },
+  "techno": {
+    "kick": {
+      "hard": [
+        "techno/approved-kick.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "techno/approved-snare.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "techno/approved-clap.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "techno/approved-hat.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "techno/approved-open.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "techno/approved-crash.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "techno/approved-tom.wav"
+      ],
+      "soft": []
+    }
+  },
+  "hardstyle1": {
+    "kick": {
+      "hard": [
+        "hardstyle1/approved-kick.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "hardstyle1/approved-snare.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "hardstyle1/approved-clap.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "hardstyle1/approved-hat.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "hardstyle1/approved-open.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "hardstyle1/approved-crash.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "hardstyle1/approved-tom.wav"
+      ],
+      "soft": []
+    }
+  },
+  "techTrance": {
+    "kick": {
+      "hard": [
+        "techTrance/kick-1.wav"
+      ],
+      "soft": []
+    },
+    "snare": {
+      "hard": [
+        "techTrance/snare-1.wav"
+      ],
+      "soft": []
+    },
+    "clap": {
+      "hard": [
+        "techTrance/clap-1.wav"
+      ],
+      "soft": []
+    },
+    "hat": {
+      "hard": [
+        "techTrance/hat-1.wav"
+      ],
+      "soft": []
+    },
+    "open": {
+      "hard": [
+        "techTrance/open-1.wav"
+      ],
+      "soft": []
+    },
+    "crash": {
+      "hard": [
+        "techTrance/crash-1.wav"
+      ],
+      "soft": []
+    },
+    "tom": {
+      "hard": [
+        "techTrance/tom-1.wav"
+      ],
+      "soft": []
+    }
+  }
+}

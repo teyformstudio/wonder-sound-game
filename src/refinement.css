@@ -1,0 +1,1056 @@
+/* A compact, actor-first version of the stage. */
+.world {
+  --gold: #ffd166;
+  min-height: 100svh;
+  background: transparent;
+}
+.top {
+  width: min(1220px, calc(100% - 36px));
+  min-height: 66px;
+}
+.top-whisper {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: rgba(59, 34, 80, 0.6);
+}
+.stage {
+  width: min(1220px, calc(100% - 36px));
+  grid-template-columns: minmax(0, 1fr);
+  min-height: calc(100svh - 66px);
+  grid-template-rows: auto minmax(290px, 1fr) auto auto;
+  gap: 6px;
+  padding-top: 3px;
+  padding-bottom: 12px;
+}
+.brand { padding-right: 12px; }
+.magic { min-width: 0; grid-template-columns: 210px minmax(0, 1fr); align-items: center; gap: 18px; }
+.tree {
+  min-height: 66px;
+  max-width: 220px;
+  padding: 7px 10px 7px 6px;
+  gap: 7px;
+  border-radius: 22px 28px 20px 25px;
+}
+.gem { width: 40px; height: 40px; }
+.tree-copy strong { font-size: 20px; letter-spacing: -0.35px; }
+.tree-copy .mini { font-size: 9px; letter-spacing: 0.7px; text-transform: uppercase; }
+.tree-action { padding: 3px 7px; font-size: 19px; line-height: 1; }
+
+.potion-tray { min-width: 0; display: flex; align-items: stretch; justify-content: flex-end; gap: 15px; }
+.potion-group { min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.potion-group-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+  color: rgba(59, 34, 80, 0.65);
+}
+.potion-group-label small { font-size: 9px; color: #915c7b; }
+.potion-tray .potions { display: flex; gap: 6px; align-items: flex-start; }
+.timed-group { position: relative; padding-left: 14px; border-left: 2px dashed rgba(59, 34, 80, 0.24); }
+.potion { position: relative; min-width: 65px; padding: 0 3px; gap: 3px; }
+.potion-glass { width: 43px; height: 43px; border-radius: 12px 12px 19px 19px; box-shadow: 0 3px 0 var(--ink); }
+.potion-glass svg { width: 24px; height: 24px; }
+.potion-glass::after { content: ""; position: absolute; inset: 5px 5px auto auto; width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, 0.75); }
+.potion-name { font-size: 11px; }
+.timed .potion-name { font-size: 10px; }
+.potion-count {
+  position: absolute;
+  right: 2px;
+  top: -4px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 10px;
+  font-weight: 600;
+}
+.potion-roll { --liquid: #ffcf70; }
+.potion-sweep { --liquid: #ff97b7; }
+.potion-freeze { --liquid: #9be8ff; }
+.potion-tape { --liquid: #86cbee; }
+.potion.is-on .potion-count { background: var(--liquid); }
+.potion.is-pending .potion-count { width: 30px; font-size: 8px; }
+.potion.is-on .potion-glass { animation: potion-jiggle 0.9s ease-in-out; }
+
+/* Fill the middle with large actors and strong, individual light shafts. */
+.band { gap: 18px; align-items: end; padding: 0 0 2px; }
+.hero { min-width: 0; align-self: end; height: min(100%, 470px); min-height: 310px; max-height: none; }
+.hero-hit {
+  position: relative;
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  width: 100%;
+  justify-content: flex-end;
+  padding: 0;
+}
+.figure {
+  position: absolute;
+  bottom: 8px;
+  left: -12%;
+  width: 124%;
+  height: calc(100% - 6px);
+  max-width: none;
+  min-height: 0;
+  transform-origin: 50% 100%;
+  transform: none;
+}
+.character { width: 100%; height: 100%; max-height: none; filter: drop-shadow(0 9px 0 rgba(59, 34, 80, 0.14)); }
+.hero .platform { position: relative; width: 91%; height: 25px; margin-top: -12px; z-index: 0; box-shadow: 0 5px 0 var(--ink), 0 8px 0 0 rgba(255, 255, 255, 0.55); }
+.hero .spot {
+  left: -22%;
+  right: -22%;
+  bottom: 7%;
+  height: 98%;
+  border-radius: 50%;
+  opacity: 0;
+  filter: blur(12px);
+  mix-blend-mode: screen;
+  background: radial-gradient(ellipse at 50% 70%, var(--glow) 0%, transparent 68%);
+}
+.hero-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  gap: 10px;
+  min-height: 56px;
+  width: 100%;
+  margin-top: 9px;
+}
+.die {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-width: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--ink);
+}
+.die > span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 34px;
+  border: 2.5px solid var(--ink);
+  border-radius: 10px 9px 11px 8px;
+  background: #fff7e8;
+  box-shadow: 0 3px 0 var(--ink);
+  transition: transform 180ms cubic-bezier(.2, 1.4, .6, 1), background 150ms ease, box-shadow 150ms ease;
+}
+.die svg { width: 22px; height: 22px; }
+.die > small {
+  font-family: var(--display);
+  font-size: 10px;
+  font-weight: 500;
+  text-shadow: 0 1px 0 rgba(255, 247, 232, 0.7);
+}
+.die-sound > span { background: #d7f0ce; }
+.die-pattern > span { background: #ffe2b2; }
+.die:hover > span { background: var(--glow); box-shadow: 0 5px 0 var(--ink); transform: rotate(-9deg) translateY(-2px); }
+.die-pattern:hover > span { transform: rotate(9deg) translateY(-2px); }
+.die:active > span { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+.hero .tag {
+  align-self: center;
+  width: max-content;
+  max-width: 100%;
+  min-height: 30px;
+  margin: 5px 0 0;
+  padding: 4px 10px;
+  z-index: 1;
+  gap: 8px;
+  border-radius: 999px;
+  background: rgba(255, 247, 232, 0.92);
+  cursor: pointer;
+}
+.hero .tag strong { font-size: 15px; }
+.hero .meter i { width: 5px; height: 5px; }
+.hero .meter { gap: 3px; }
+.hero .role { margin: 4px 0 0; min-height: 15px; font-size: 10px; text-align: center; }
+.world[data-mode="minor"] .hero .role { color: #fff7e8; }
+.world[data-mode="minor"] .potion-group-label,
+.world[data-mode="minor"] .potion-name,
+.world[data-mode="minor"] .top-whisper { color: #fff8e5; text-shadow: 0 1px 1px #2b224c; }
+.world[data-mode="minor"] .potion-group-label small { color: #ffdbe5; }
+.world[data-mode="minor"] .die > small { color: #fff7e8; text-shadow: 0 1px 0 var(--ink); }
+
+.aurora, .sky-glow, .critters { position: fixed; pointer-events: none; }
+.aurora { inset: 0; z-index: 0; overflow: hidden; }
+.aurora i {
+  position: absolute;
+  bottom: 0;
+  left: var(--x);
+  width: 34%;
+  height: 88vh;
+  opacity: 0;
+  translate: -50% 0;
+  background: linear-gradient(to top, color-mix(in srgb, var(--glow), transparent 35%), color-mix(in srgb, var(--glow), transparent 96%) 70%, transparent);
+  clip-path: polygon(47% 0, 53% 0, 100% 100%, 0 100%);
+  filter: blur(20px);
+  mix-blend-mode: screen;
+  transition: opacity 500ms ease;
+}
+
+/* A two-part control bar. The central action is intentionally oversized. */
+.console {
+  grid-template-columns: auto minmax(160px, 1fr) auto auto auto auto;
+  gap: 14px;
+  min-height: 88px;
+  padding: 9px 16px 10px;
+  border-radius: 30px 32px 28px 30px;
+  background: linear-gradient(180deg, #5c3e79, #392150);
+}
+.console button:focus-visible { outline-offset: 4px; }
+.play { width: 66px; height: 66px; }
+.surprise-big {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 56px;
+  padding: 6px 14px;
+  border: 3px solid #241428;
+  border-radius: 18px 22px 17px 20px;
+  background: linear-gradient(145deg, #ff7b8a, #ffd166);
+  box-shadow: 0 4px 0 #241428;
+  font-family: var(--display);
+  font-size: 23px;
+  font-weight: 600;
+  color: #3b2250;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+}
+.surprise-big svg { width: 31px; height: 31px; flex: none; animation: twirl 4.6s ease-in-out infinite; }
+.surprise-big:hover { transform: translateY(-3px) rotate(-0.5deg); box-shadow: 0 7px 0 #241428; filter: brightness(1.05); }
+.surprise-big:active { transform: translateY(3px); box-shadow: 0 1px 0 #241428; }
+.lamps span { width: 28px; height: 28px; font-size: 12px; }
+.console .mood { min-width: 140px; padding: 7px 10px; }
+.console .mood strong { font-size: 16px; }
+.console .mood small { display: block; max-width: 150px; font-size: 10px; line-height: 1.2; }
+.console .tempo { padding: 7px 8px; }
+.console .rec { min-width: 132px; }
+.ribbon { min-height: 30px; padding: 4px 12px; border-width: 2px; background: rgba(255, 247, 232, 0.85); }
+.ribbon-label, .ribbon-hint { font-size: 9px; }
+.r-group i { width: 17px; height: 6px; }
+
+@keyframes potion-jiggle {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  40% { transform: translateY(-5px) rotate(-6deg); }
+  70% { transform: translateY(-2px) rotate(5deg); }
+}
+@keyframes aurora-dance {
+  0%, 100% { opacity: 0.65; transform: scaleX(1); }
+  35% { opacity: 0.85; transform: scaleX(1.06); }
+}
+
+@media (max-width: 1040px) {
+  .magic { grid-template-columns: 190px minmax(0, 1fr); gap: 10px; }
+  .potion { min-width: 50px; }
+  .potion-tray .potions { gap: 3px; }
+  .potion-tray { gap: 8px; }
+  .potion-glass { width: 38px; height: 38px; }
+  .potion-name { font-size: 10px; }
+  .timed-group { padding-left: 8px; }
+  .potion-group-label { font-size: 8px; }
+  .potion-group-label small { font-size: 8px; }
+  .tree-copy strong { font-size: 18px; }
+  .band { gap: 12px; }
+  .hero { min-height: 300px; }
+  .hero .tag { padding: 4px 8px; gap: 4px; }
+  .hero .tag strong { font-size: 13px; }
+  .hero .meter i { width: 4px; height: 4px; }
+  .hero .meter { gap: 2px; }
+  .console { grid-template-columns: auto minmax(130px, 1fr) auto auto auto; gap: 9px; min-height: 78px; padding: 8px 12px; }
+  .console .lamps { display: none; }
+  .surprise-big { font-size: 21px; padding: 6px 10px; }
+}
+
+@media (max-width: 760px) {
+  .top, .stage { width: calc(100% - 20px); }
+  .top-whisper { font-size: 9px; }
+  .brand { padding: 4px 9px 4px 4px; }
+  .brand strong { font-size: 15px; }
+  .brand small { display: none; }
+  .stage { grid-template-rows: auto auto auto auto; gap: 9px; min-height: calc(100svh - 58px); }
+  .magic { grid-template-columns: 1fr; gap: 9px; }
+  .tree { min-height: 52px; max-width: 100%; padding: 3px 9px 3px 6px; gap: 6px; border-radius: 20px; }
+  .tree-copy { grid-template-columns: auto auto; align-items: center; gap: 9px; }
+  .tree-copy .mini { font-size: 9px; }
+  .tree-copy strong { font-size: 19px; }
+  .tree-action { padding: 3px 8px; }
+  .gem { width: 36px; height: 36px; }
+  .potion-tray { justify-content: center; gap: 4px; }
+  .potion-group { flex: 1; gap: 3px; }
+  .potion-tray .potions { width: 100%; justify-content: space-between; gap: 3px; }
+  .potion { flex: 1; min-width: 0; padding: 0 2px; }
+  .potion-name { font-size: 9px; }
+  .timed .potion-name { font-size: 9px; }
+  .potion-glass { width: 36px; height: 36px; }
+  .potion-group-label { padding: 1px 2px; font-size: 8px; letter-spacing: 0; }
+  .potion-group-label small { font-size: 8px; }
+  .timed-group { padding-left: 6px; }
+  .potion-count { width: 17px; height: 17px; font-size: 9px; right: -3px; top: -3px; }
+  .band { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 254px; gap: 13px; padding-top: 8px; }
+  .hero { min-height: 0; height: 254px; }
+  .hero-hit { flex: 1; min-height: 140px; }
+  .figure { bottom: 3px; width: 118%; left: -9%; }
+  .hero .platform { height: 15px; margin-top: -8px; }
+  .hero-tools { min-height: 43px; margin-top: 7px; gap: 10px; }
+  .die > span { width: 31px; height: 29px; border-radius: 8px; border-width: 2px; }
+  .die svg { width: 19px; height: 19px; }
+  .die > small { font-size: 9px; }
+  .hero .tag { margin-top: 4px; min-height: 28px; padding: 4px 8px; }
+  .hero .tag strong { font-size: 12px; }
+  .hero .meter { display: none; }
+  .hero .role { display: none; }
+  .ribbon { gap: 5px; padding: 5px 8px; overflow: hidden; }
+  .r-group { gap: 2px; padding: 2px 4px; }
+  .r-group i { width: 9px; height: 6px; }
+  .ribbon-label { font-size: 8px; }
+  .ribbon-hint { display: none; }
+  .console {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-auto-flow: row;
+    gap: 8px;
+    padding: 10px 12px 11px;
+    border-radius: 27px;
+  }
+  .console .play { width: 58px; height: 58px; }
+  .surprise-big { width: 100%; min-height: 53px; font-size: 21px; padding: 7px 12px; }
+  .surprise-big svg { width: 25px; height: 25px; }
+  .console .mood { grid-column: 1 / 3; min-width: 0; padding: 5px 9px; }
+  .console .mood strong { font-size: 15px; }
+  .console .mood small { display: none; }
+  .console .tempo { grid-column: 3; grid-row: 2; padding: 3px 8px; }
+  .console .rec { grid-column: 3; grid-row: 1; min-width: 0; padding: 6px 8px; }
+  .console .rec strong { font-size: 11px; }
+  .console .rec small { font-size: 8px; }
+  .console .rec i { width: 10px; height: 10px; }
+  .console .mood { grid-row: 2; }
+  .console .lamps { display: none; }
+  .console .mood .mini, .console .tempo .mini { font-size: 9px; }
+  .console .surprise-big { grid-column: 2; grid-row: 1; }
+  .console .play { grid-column: 1; grid-row: 1; }
+  .console .tempo-icon { width: 23px; height: 23px; }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .top { min-height: 40px; width: calc(100% - 20px); }
+  .top-whisper { display: none; }
+  .stage { grid-template-rows: auto minmax(145px, 1fr) auto auto; gap: 3px; min-height: calc(100svh - 40px); padding-bottom: 5px; }
+  .magic { grid-template-columns: 180px minmax(0, 1fr); gap: 8px; }
+  .tree { min-height: 46px; max-width: 185px; padding: 3px 6px; border-width: 2px; }
+  .gem { width: 32px; height: 32px; }
+  .tree-copy { display: grid; gap: 1px; }
+  .tree-copy strong { font-size: 15px; }
+  .tree-copy .mini { font-size: 7px; }
+  .potion-tray .potions { gap: 4px; }
+  .potion-tray { gap: 5px; }
+  .potion { min-width: 39px; padding: 0 2px; gap: 1px; }
+  .potion-glass { width: 30px; height: 30px; border-width: 2px; border-radius: 10px 10px 13px 13px; }
+  .potion-glass svg { width: 18px; height: 18px; }
+  .potion-group-label, .potion-group-label small { font-size: 7px; }
+  .potion-name, .timed .potion-name { font-size: 8px; }
+  .potion-count { width: 14px; height: 14px; font-size: 7px; right: 0; top: -3px; }
+  .timed-group { padding-left: 7px; }
+  .band { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: auto; gap: 8px; padding-top: 0; }
+  .hero { height: 100%; min-height: 145px; max-height: 250px; }
+  .hero-hit { min-height: 90px; }
+  .figure { left: -5%; width: 110%; bottom: 5px; height: calc(100% - 3px); }
+  .hero-tools { margin-top: 3px; min-height: 35px; gap: 8px; }
+  .die { min-width: 36px; gap: 1px; }
+  .die > span { width: 28px; height: 25px; border-width: 2px; border-radius: 7px; }
+  .die svg { width: 17px; height: 17px; }
+  .die > small { font-size: 8px; }
+  .hero .tag { margin-top: 1px; min-height: 22px; padding: 2px 7px; border-width: 2px; box-shadow: 0 2px 0 var(--ink); }
+  .hero .tag strong { font-size: 10px; }
+  .hero .meter { display: none; }
+  .hero .role { display: none; }
+  .hero .platform { height: 11px; margin-top: -4px; border-width: 2px; }
+  .ribbon { min-height: 23px; padding: 3px 10px; }
+  .ribbon-label { font-size: 8px; }
+  .r-group i { width: 13px; height: 5px; }
+  .console { min-height: 54px; grid-template-columns: auto minmax(110px, 1fr) auto auto auto auto; padding: 5px 9px; gap: 8px; }
+  .console .play { grid-row: 1; grid-column: 1; width: 40px; height: 40px; }
+  .surprise-big { grid-column: 2; min-height: 39px; padding: 5px 10px; font-size: 19px; }
+  .surprise-big svg { width: 22px; height: 22px; }
+  .console .lamps { display: flex; grid-column: 3; grid-row: 1; }
+  .lamps span { width: 21px; height: 21px; font-size: 11px; }
+  .console .mood { grid-column: 4; grid-row: 1; min-width: 96px; padding: 3px 7px; }
+  .console .mood strong { font-size: 12px; }
+  .console .mood small { display: none; }
+  .console .tempo { grid-column: 5; grid-row: 1; padding: 3px 7px; }
+  .console .tempo-icon { width: 21px; height: 21px; }
+  .console .rec { grid-column: 6; grid-row: 1; min-width: 108px; min-height: 36px; padding: 4px 7px; }
+  .console .rec strong { font-size: 11px; }
+  .console .rec small { font-size: 8px; }
+  .toast { top: 45px; }
+}
+
+@media (orientation: landscape) and (max-height: 380px) {
+  .stage { grid-template-rows: auto minmax(135px, 1fr) auto; }
+  .top { min-height: 34px; }
+  .hero { min-height: 135px; }
+  .hero-hit { min-height: 80px; }
+  .hero-tools { min-height: 31px; }
+  .die > span { width: 26px; height: 23px; }
+  .die > small { font-size: 7px; }
+  .hero .tag { min-height: 20px; padding: 1px 6px; }
+  .hero .tag strong { font-size: 10px; }
+  .ribbon { display: none; }
+  .console .lamps { display: none; }
+  .console { grid-template-columns: auto minmax(100px, 1fr) auto auto auto; }
+  .console .mood { grid-column: 3; }
+  .console .tempo { grid-column: 4; }
+  .console .rec { grid-column: 5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero:hover .figure, .die:hover > span, .surprise-big:hover { transform: none !important; }
+}
+
+@media (max-width: 380px) {
+  .surprise-big { font-size: 18px; gap: 5px; padding: 6px; }
+  .surprise-big svg { width: 20px; height: 20px; }
+  .potion-tray { gap: 2px; }
+  .timed-group { padding-left: 3px; }
+  .potion-group-label, .potion-group-label small { font-size: 7px; }
+  .potion-name, .timed .potion-name { font-size: 8px; }
+}
+
+.world[data-feel="bossa"] { --accent: #f4b35f; }
+.world[data-feel="funk"] { --accent: #c9e55b; }
+.world[data-feel="dream"] { --accent: #e5a7f8; }
+.world[data-feel="space"] { --accent: #91b0ff; }
+.world[data-feel="space"] .sky::after { opacity: 0.75; }
+.world[data-feel="space"] .stars { opacity: 1; }
+.world[data-feel="space"] .ground { filter: brightness(0.65) saturate(0.8); }
+
+.world[data-feel="trap"] { --accent: #b57bff; }
+.world[data-feel="house"] { --accent: #4fd6ff; }
+.world[data-feel="retro"] { --accent: #ff6fd8; }
+.world[data-feel="chill"] { --accent: #ffc27a; }
+.world[data-feel="house"][data-live="true"] .beams { opacity: 1; }
+
+/* ---------- raised stage, bottom effects, darker scene ---------- */
+
+.sky {
+  filter: brightness(0.6) saturate(0.94) contrast(1.04);
+}
+.sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(20, 13, 46, 0.42), rgba(20, 13, 46, 0.16) 42%, rgba(16, 10, 36, 0.46)),
+    radial-gradient(ellipse at 50% 72%, transparent 0%, rgba(18, 11, 40, 0.28) 78%);
+}
+.world .ground {
+  filter: brightness(0.68) saturate(0.92);
+}
+.world[data-mode="minor"] .ground {
+  filter: brightness(0.48) saturate(0.82);
+}
+
+.top {
+  min-height: 56px;
+}
+.stage {
+  min-height: calc(100svh - 56px);
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+  gap: 5px;
+  padding-top: 0;
+  padding-bottom: 8px;
+}
+.magic {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.tree {
+  min-height: 52px;
+  max-width: 214px;
+  padding: 5px 9px 5px 5px;
+}
+.gem {
+  width: 36px;
+  height: 36px;
+}
+.tree-copy strong {
+  font-size: 19px;
+}
+.band {
+  align-items: end;
+  padding-top: 0;
+}
+.hero {
+  height: min(100%, 510px);
+  min-height: 330px;
+}
+.figure {
+  left: -15%;
+  width: 130%;
+}
+.hero .spot {
+  left: -30%;
+  right: -30%;
+  bottom: 4%;
+  height: 108%;
+  filter: blur(7px);
+  background:
+    radial-gradient(ellipse at 50% 72%, color-mix(in srgb, var(--glow) 88%, white) 0%, color-mix(in srgb, var(--glow) 62%, transparent) 42%, transparent 72%);
+}
+.aurora i {
+  width: 44%;
+  height: 98vh;
+  filter: blur(13px);
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--glow) 82%, transparent),
+    color-mix(in srgb, var(--glow) 38%, transparent) 52%,
+    transparent 76%
+  );
+}
+
+.effects-dock {
+  position: relative;
+  z-index: 4;
+  padding: 8px 12px 9px;
+  border: 3px solid #211331;
+  border-radius: 28px 30px 26px 28px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(255, 209, 102, 0.18), transparent 30%),
+    linear-gradient(180deg, rgba(54, 34, 82, 0.96), rgba(31, 19, 52, 0.98));
+  box-shadow: 0 6px 0 #211331;
+  color: var(--cream);
+}
+.effects-dock .potion-tray {
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+.effects-dock .potion-group {
+  flex: 1;
+  align-items: center;
+  gap: 4px;
+}
+.effects-dock .potion-group-label {
+  color: #eadcf5;
+  font-size: 10px;
+  text-shadow: none;
+}
+.effects-dock .potion-group-label small {
+  color: #ffc7d6;
+  font-size: 10px;
+}
+.effects-dock .timed-group {
+  border-left-color: rgba(255, 247, 232, 0.28);
+}
+.effects-dock .potions {
+  width: 100%;
+  justify-content: space-between;
+  gap: 8px;
+}
+.effects-dock .potion {
+  min-width: 82px;
+  min-height: 78px;
+  padding: 2px 4px 0;
+  gap: 4px;
+}
+.effects-dock .potion-glass {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px 18px 25px 25px;
+  box-shadow: 0 4px 0 #211331;
+}
+.effects-dock .potion-glass svg {
+  width: 34px;
+  height: 34px;
+}
+.effects-dock .potion-name,
+.effects-dock .timed .potion-name {
+  color: var(--cream);
+  font-size: 13px;
+  text-shadow: none;
+}
+.effects-dock .potion.is-on .potion-glass {
+  box-shadow:
+    0 4px 0 #211331,
+    0 0 24px var(--liquid),
+    0 0 46px color-mix(in srgb, var(--liquid) 58%, transparent);
+}
+.effects-dock .potion-count {
+  top: -5px;
+  right: 5px;
+  width: 23px;
+  height: 23px;
+  font-size: 10px;
+}
+.effects-dock .potion.is-pending .potion-count {
+  width: 34px;
+  font-size: 8px;
+}
+
+.hero:has(.voice-panel) {
+  z-index: 30;
+}
+.die-sound {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.die-sound > span {
+  touch-action: none;
+}
+.voice-panel {
+  position: absolute;
+  z-index: 40;
+  left: 50%;
+  bottom: 104px;
+  display: flex;
+  width: min(252px, calc(100vw - 24px));
+  max-height: min(342px, 56vh);
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px;
+  border: 3px solid var(--ink);
+  border-radius: 21px 23px 19px 22px;
+  background: var(--cream);
+  box-shadow: 0 6px 0 var(--ink), 0 22px 48px rgba(24, 14, 44, 0.34);
+  color: var(--ink);
+  transform: translateX(-50%);
+  animation: voice-pop 190ms cubic-bezier(0.25, 1.35, 0.55, 1) both;
+}
+.voice-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 600;
+}
+.voice-panel-head button {
+  display: grid;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: #ffe2b2;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+.voice-list {
+  display: grid;
+  gap: 5px;
+  overflow-y: auto;
+  padding-right: 2px;
+  scrollbar-width: thin;
+}
+.voice-option {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 2px solid rgba(59, 34, 80, 0.28);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+}
+.voice-option:hover {
+  border-color: var(--ink);
+  background: #ffedbe;
+}
+.voice-option.is-current {
+  border-color: var(--ink);
+  background: #d9f2cd;
+  box-shadow: 0 2px 0 var(--ink);
+}
+.voice-option b {
+  flex: none;
+  font-size: 9px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+.voice-panel > small {
+  color: #7c6884;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+@keyframes voice-pop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@media (max-width: 1040px) {
+  .effects-dock .potion {
+    min-width: 66px;
+    min-height: 70px;
+  }
+  .effects-dock .potion-glass {
+    width: 54px;
+    height: 54px;
+  }
+  .effects-dock .potion-glass svg {
+    width: 30px;
+    height: 30px;
+  }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 760px) {
+  .top {
+    min-height: 52px;
+  }
+  .stage {
+    min-height: calc(100svh - 52px);
+    grid-template-rows: auto auto auto auto auto;
+    gap: 7px;
+  }
+  .magic {
+    min-height: 48px;
+  }
+  .tree {
+    min-height: 48px;
+  }
+  .band {
+    padding-top: 2px;
+  }
+  .voice-panel {
+    bottom: 88px;
+    width: min(238px, calc(100vw - 20px));
+  }
+  .band .hero:nth-child(odd) .voice-panel {
+    left: -5px;
+    transform: none;
+    animation-name: voice-pop-left;
+  }
+  .band .hero:nth-child(even) .voice-panel {
+    right: -5px;
+    left: auto;
+    transform: none;
+    animation-name: voice-pop-left;
+  }
+  .effects-dock {
+    padding: 7px 8px 8px;
+    border-radius: 24px;
+  }
+  .effects-dock .potion-tray {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .effects-dock .potion-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+  }
+  .effects-dock .potion-group-label {
+    width: 76px;
+    flex: none;
+    flex-wrap: wrap;
+    font-size: 8px;
+    line-height: 1.15;
+  }
+  .effects-dock .potion-group-label small {
+    font-size: 8px;
+  }
+  .effects-dock .timed-group {
+    padding-top: 6px;
+    padding-left: 0;
+    border-top: 2px dashed rgba(255, 247, 232, 0.24);
+    border-left: 0;
+  }
+  .effects-dock .potions {
+    gap: 4px;
+  }
+  .effects-dock .potion {
+    min-width: 0;
+    min-height: 62px;
+    flex: 1;
+  }
+  .effects-dock .potion-glass {
+    width: 46px;
+    height: 46px;
+  }
+  .effects-dock .potion-glass svg {
+    width: 26px;
+    height: 26px;
+  }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name {
+    font-size: 10px;
+  }
+}
+
+@keyframes voice-pop-left {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .top {
+    min-height: 38px;
+  }
+  .stage {
+    min-height: calc(100svh - 38px);
+    grid-template-rows: auto minmax(104px, 1fr) auto auto auto;
+    gap: 3px;
+    padding-bottom: 4px;
+  }
+  .magic {
+    min-height: 40px;
+  }
+  .tree {
+    min-height: 40px;
+    max-width: 190px;
+  }
+  .gem {
+    width: 30px;
+    height: 30px;
+  }
+  .hero {
+    min-height: 118px;
+  }
+  .voice-panel {
+    bottom: 68px;
+    width: min(226px, calc(100vw - 20px));
+    max-height: min(250px, 72vh);
+    padding: 7px;
+  }
+  .voice-option {
+    min-height: 30px;
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .effects-dock {
+    padding: 4px 8px 5px;
+    border-width: 2px;
+    border-radius: 20px;
+    box-shadow: 0 3px 0 #211331;
+  }
+  .effects-dock .potion-tray {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  .effects-dock .potion-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+  }
+  .effects-dock .potion-group-label {
+    width: 48px;
+    flex: none;
+    flex-wrap: wrap;
+    line-height: 1.1;
+  }
+  .effects-dock .potions {
+    flex: 1;
+  }
+  .console {
+    min-height: 48px;
+  }
+  .effects-dock .timed-group {
+    padding-top: 0;
+    padding-left: 8px;
+    border-top: 0;
+    border-left: 2px dashed rgba(255, 247, 232, 0.24);
+  }
+  .magic {
+    min-height: 36px;
+  }
+  .tree {
+    min-height: 36px;
+  }
+  .gem {
+    width: 26px;
+    height: 26px;
+  }
+  .tree-copy strong {
+    font-size: 13px;
+  }
+  .hero-hit {
+    min-height: 72px;
+  }
+  .hero-tools {
+    min-height: 30px;
+    margin-top: 2px;
+  }
+  .hero .tag {
+    min-height: 20px;
+  }
+  .ribbon {
+    min-height: 20px;
+    padding: 2px 8px;
+  }
+  .console .play {
+    width: 38px;
+    height: 38px;
+  }
+  .surprise-big {
+    min-height: 34px;
+    font-size: 17px;
+  }
+  .effects-dock .potion {
+    min-height: 44px;
+  }
+  .effects-dock .potion-glass {
+    width: 36px;
+    height: 36px;
+  }
+  .effects-dock .potion-glass svg {
+    width: 20px;
+    height: 20px;
+  }
+  .effects-dock .potion-group-label,
+  .effects-dock .potion-group-label small {
+    font-size: 7px;
+  }
+  .effects-dock .potions {
+    gap: 4px;
+  }
+  .effects-dock .potion {
+    min-width: 48px;
+    min-height: 44px;
+    padding-top: 0;
+  }
+  .effects-dock .potion-glass {
+    width: 36px;
+    height: 36px;
+    border-width: 2px;
+    border-radius: 13px 13px 17px 17px;
+  }
+  .effects-dock .potion-glass svg {
+    width: 20px;
+    height: 20px;
+  }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name {
+    font-size: 9px;
+  }
+  .effects-dock .potion-count {
+    width: 18px;
+    height: 18px;
+    font-size: 8px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 380px) {
+  .stage {
+    grid-template-rows: auto minmax(96px, 1fr) auto auto;
+  }
+  .magic {
+    min-height: 34px;
+  }
+  .tree {
+    min-height: 34px;
+  }
+  .gem {
+    width: 25px;
+    height: 25px;
+  }
+  .effects-dock {
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  .effects-dock .potion {
+    min-height: 43px;
+  }
+  .effects-dock .potion-glass {
+    width: 36px;
+    height: 36px;
+  }
+  .effects-dock .potion-glass svg {
+    width: 20px;
+    height: 20px;
+  }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name {
+    font-size: 8px;
+  }
+  .effects-dock .potion-group-label {
+    width: 40px;
+    font-size: 6px;
+  }
+  .effects-dock .potion-group-label small {
+    font-size: 6px;
+  }
+  .effects-dock .potion {
+    min-height: 42px;
+  }
+  .console {
+    min-height: 42px;
+  }
+  .hero {
+    min-height: 104px;
+  }
+  .hero-hit {
+    min-height: 70px;
+  }
+  .voice-panel {
+    bottom: 58px;
+    max-height: 68vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .effects-dock .potion-group-label {
+    width: 62px;
+    font-size: 7px;
+  }
+  .effects-dock .potion-glass {
+    width: 42px;
+    height: 42px;
+  }
+  .effects-dock .potion-name,
+  .effects-dock .timed .potion-name {
+    font-size: 9px;
+  }
+}
+

@@ -1,0 +1,149 @@
+[
+  {
+    "kit": "trap",
+    "part": "kick",
+    "source": "work/drums/source/libre/drums/one shot/kicks/stomp kick 21 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/trap/kick-1.wav",
+    "sha256": "373b6b9e0bf077a49c64cb18fad2f5b0d63ad5784b6f34de0271b8af0a7249fa"
+  },
+  {
+    "kit": "trap",
+    "part": "snare",
+    "source": "work/drums/source/libre/drums/one shot/snares/snare 8 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/trap/snare-1.wav",
+    "sha256": "e64c456693ceb85822f5659090be2d9af503f4ee805f5d583d3adf6ccc264f6b"
+  },
+  {
+    "kit": "trap",
+    "part": "clap",
+    "source": "work/drums/source/libre/drums/one shot/claps/trap clap 3 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/trap/clap-1.wav",
+    "sha256": "1ee6042982c47fe83e3be1f88be39a6909ff11f24e2548175e18f254b2c74a7e"
+  },
+  {
+    "kit": "trap",
+    "part": "hat",
+    "source": "work/drums/source/libre/drums/one shot/hi hats/ch 3 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/trap/hat-1.wav",
+    "sha256": "aa09788fafb7b9d9f93df0447a6a48d4521e67d20bc13522b36e2492a5873a3c"
+  },
+  {
+    "kit": "trap",
+    "part": "open",
+    "source": "work/drums/source/libre/drums/one shot/hi hats/Open Hat 1 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/trap/open-1.wav",
+    "sha256": "2912034d65d4e3bdb84d302146d2c7250aedae848c2b0507956c83efed736bd0"
+  },
+  {
+    "kit": "trap",
+    "part": "crash",
+    "source": "work/drums/source/uzu-drumkit/cr/11_cr_mot4i.wav",
+    "processed": "outputs/drums/candidates/assets/trap/crash-1.wav",
+    "sha256": "7baf4c417108ef3c2f2fda886dc5cc9d2d487353cb812396c511a8f6f096d873"
+  },
+  {
+    "kit": "trap",
+    "part": "tom",
+    "source": "work/drums/source/uzu-drumkit/mt/10_mt_mot4i.wav",
+    "processed": "outputs/drums/candidates/assets/trap/tom-1.wav",
+    "sha256": "392fa2ce71bf061c7d3806bb066f398f961af183fa39359a3e7b0d398cf23487"
+  },
+  {
+    "kit": "dnb",
+    "part": "kick",
+    "source": "work/drums/source/libre/drums/Moderncat 0.1/Kick 2 @Lifeline.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/kick-1.wav",
+    "sha256": "a8ce4871be3317922fbef9d5d95e409078bab7e107382efa9058d365c999bdd5"
+  },
+  {
+    "kit": "dnb",
+    "part": "snare",
+    "source": "work/drums/source/libre/drums/Moderncat 0.1/Snare 11 @Lifeline.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/snare-1.wav",
+    "sha256": "89446261878e8ad3936c46cb2bffa99b2572d5bc9da58f78ebd84400bd9f8011"
+  },
+  {
+    "kit": "dnb",
+    "part": "clap",
+    "source": "work/drums/source/libre/drums/one shot/claps/trap clap 1 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/clap-1.wav",
+    "sha256": "2a19154261971d6b34cda5d23789cb57a345c47712ce243b7b6128b689487b3e"
+  },
+  {
+    "kit": "dnb",
+    "part": "hat",
+    "source": "work/drums/source/libre/drums/one shot/hi hats/ch 6 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/hat-1.wav",
+    "sha256": "b17611e0ca365dfa61deab4f347b11917c1625b282ab735dc3afe1e29c531994"
+  },
+  {
+    "kit": "dnb",
+    "part": "open",
+    "source": "work/drums/source/uzu-drumkit/oh/11_oh_switchangel.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/open-1.wav",
+    "sha256": "139e9bdf45b6b552bc2cd63b68567fc81ec3def0034a89488965ac5f61005725"
+  },
+  {
+    "kit": "dnb",
+    "part": "crash",
+    "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/crash-1.wav",
+    "sha256": "c39f7acb2a359ad7248e589c26b7e56389715ebd30ff63388c54f1cad3253ac0"
+  },
+  {
+    "kit": "dnb",
+    "part": "tom",
+    "source": "work/drums/source/uzu-drumkit/ht/10_ht_mot4i.wav",
+    "processed": "outputs/drums/candidates/assets/dnb/tom-1.wav",
+    "sha256": "01e247932f5abd6dd8e232c3ef41f0638ffeb0d98b50a04e5c8209ef038c216f"
+  },
+  {
+    "kit": "techno",
+    "part": "kick",
+    "source": "work/drums/source/libre/drums/one shot/kicks/stomp kick 16 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/techno/kick-1.wav",
+    "sha256": "474a70d27bf55076ab6ab719614ca8a8d4fb1a26a5e509bd78e235d617a36a40"
+  },
+  {
+    "kit": "techno",
+    "part": "snare",
+    "source": "work/drums/source/libre/drums/Moderncat 0.1/Snare 1 @Lifeline.wav",
+    "processed": "outputs/drums/candidates/assets/techno/snare-1.wav",
+    "sha256": "08e35483fc32fce8b4ea4371cdbd9680c205831694c061935c7f95605e690b62"
+  },
+  {
+    "kit": "techno",
+    "part": "clap",
+    "source": "work/drums/source/uzu-drumkit/cp/10_cp_switchangel.wav",
+    "processed": "outputs/drums/candidates/assets/techno/clap-1.wav",
+    "sha256": "2ec1f4f61d9acd6ba55e327a116f52d90c8883191b422167bbf212ba5ad59720"
+  },
+  {
+    "kit": "techno",
+    "part": "hat",
+    "source": "work/drums/source/libre/drums/one shot/hi hats/ch 9 @TeaBoi.wav",
+    "processed": "outputs/drums/candidates/assets/techno/hat-1.wav",
+    "sha256": "bd08744603e81d69b7d033797c1024751e9f8a08f5a9f528deb4655a71c65d1b"
+  },
+  {
+    "kit": "techno",
+    "part": "open",
+    "source": "work/drums/source/uzu-drumkit/oh/13_oh_switchangel.wav",
+    "processed": "outputs/drums/candidates/assets/techno/open-1.wav",
+    "sha256": "d3c172431ac66f96cc73e44857762483ac906938d8f56ee862b7a02c0aa1fc96"
+  },
+  {
+    "kit": "techno",
+    "part": "crash",
+    "source": "work/drums/source/uzu-drumkit/cr/10_cr_switchangel.wav",
+    "processed": "outputs/drums/candidates/assets/techno/crash-1.wav",
+    "sha256": "c39f7acb2a359ad7248e589c26b7e56389715ebd30ff63388c54f1cad3253ac0"
+  },
+  {
+    "kit": "techno",
+    "part": "tom",
+    "source": "work/drums/source/uzu-drumkit/lt/10_lt_mot4i.wav",
+    "processed": "outputs/drums/candidates/assets/techno/tom-1.wav",
+    "sha256": "11b76fdeaee8bfeb6d69802fa3caed3b564a08971f7c00aa86cdd8f880fe6798"
+  }
+]

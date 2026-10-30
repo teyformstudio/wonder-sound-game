@@ -1,0 +1,4 @@
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Approved kicks: waveplaySFX Club Kick 243034; tasmanian-drums Tight Kick 157757.
+Dubstep snare: mrbossosity 774955 (CC0). Other Dubstep parts: Uzu Drumkit (Unlicense).
+Kick/snare runtime WAVs are decoded derivatives of public HQ MP3, not original lossless recordings.
