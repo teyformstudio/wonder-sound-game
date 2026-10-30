@@ -22,6 +22,8 @@ async function boot() {
       return;
     }
     const { default: App } = await import("./App");
+    const {preloadDrumBytes} = await import("./drum-sampler");
+    await preloadDrumBytes();
     createRoot(document.getElementById("root")!).render(
       <StrictMode><App /></StrictMode>,
     );

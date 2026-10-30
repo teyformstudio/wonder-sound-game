@@ -349,7 +349,6 @@ export default function App() {
     playingRef.current = false;
     setPlaying(false);
     focusPaused.current = fromFocus;
-    if (!fromFocus) platform.playing(false);
     clearVisualTimers();
     expressionAt.current = {};
     for (const hero of Object.values(heroes.current))
@@ -408,7 +407,6 @@ export default function App() {
     playingRef.current = true;
     focusPaused.current = false;
     setPlaying(true);
-    platform.playing(true);
     const current = mixRef.current;
     countStyle(FEELS[current.style].id);
     if (IDS.every((id) => current.active[id])) updateProgress({ band: true });
@@ -955,6 +953,8 @@ export default function App() {
     if (resultAudio.current) resultAudio.current.volume = volume;
   }, [result, volume]);
   useEffect(() => platform.onMute(setPlatformMuted), []);
+  // The creative stage is playable while the sequencer is stopped. Dialogs are breaks.
+  useEffect(()=>{if(panel)platform.playing(false);else if(platform.hasLoaded)platform.playing(true);},[panel]);
   useEffect(() => {
     if (stars > completedRef.current) {
       if (panel?.type === "sparks") {
@@ -1093,7 +1093,7 @@ export default function App() {
       }
       engineRef.current?.close();
       releaseRecording(resultRef.current);
-      platform.playing(false);
+      queueMicrotask(()=>{if(!mounted.current)platform.playing(false);});
     };
   }, []);
   const resultAudio = useRef<HTMLAudioElement | null>(null);

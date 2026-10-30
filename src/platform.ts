@@ -49,6 +49,7 @@ export const platform = {
   get sdkReady() {
     return sdk !== null;
   },
+  get hasLoaded(){return loaded;},
   get muted() {
     return muted;
   },
@@ -119,6 +120,7 @@ export const platform = {
     if (!loaded) {
       loaded = true;
       safe(() => sdk?.game.loadingStop());
+      platform.playing(true);
     }
   },
   playing(value: boolean) {

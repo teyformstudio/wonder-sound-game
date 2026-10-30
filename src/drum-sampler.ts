@@ -56,7 +56,9 @@ function sampleBytes(url: string): Promise<ArrayBuffer> {
   return pending;
 }
 // Fetch before the first gesture; decode only in the gesture-created audio context.
-void Promise.all(Object.values(urls).map(sampleBytes)).catch(() => undefined);
+const drumBytesReady = Promise.all(Object.values(urls).map(sampleBytes)).then(() => undefined);
+void drumBytesReady.catch(() => undefined);
+export function preloadDrumBytes(){return drumBytesReady;}
 
 export function loadDrumSamples(ctx: AudioClock): Promise<void> {
   const existing = states.get(ctx);
