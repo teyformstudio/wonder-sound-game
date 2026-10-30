@@ -18,3 +18,5 @@ TypeScript and both builds passed. 200 arrangements/legacy migrations and 16 tim
 SDK mock passes initialization, loading/gameplay deduplication, mute and Data storage. Portal QA remains separate.
 Portal ZIP about 8.6MB; 82 files, 12.2MB unpacked including legal source. Full application source supplied separately; encoder source and rebuild instructions bundled.
 Three composed covers: 1920×1080, 800×1200, 800×800. Two silent 18s animated previews: 1920×1080 and 1080×1620, derived from actual artwork, not presented as live screen recordings.
+
+Final technical candidate: 38f5314, CrazyGames build 77f5d56c-de24-45b2-9d8d-7c58402a100f. Real Preview detects init, loading start/stop, gameplay start automatically when all drum bytes and the creative stage are ready. Official QA showed 5.6MB / 3.6 seconds. The sequencer's Stop is separate from leaving the creative scene; dialogs are gameplay breaks. Platform mute and persisted English selection were verified in the live SDK. Core, MediaRecorder/export, multitouch and 60 actual en/es/ru layout cases passed. Final submission is a separate portal state.

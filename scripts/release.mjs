@@ -8,6 +8,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = path.resolve(process.argv[2] || path.join(root, "release"));
 if (out === root || out === path.join(root, "dist"))
   throw Error("Choose a separate release directory.");
+const tested = spawnSync(process.platform === "win32" ? "npm.cmd" : "npm",["test"],{cwd:root,stdio:"inherit"});
+if(tested.status)process.exit(tested.status??1);
 const built = spawnSync(
   process.platform === "win32" ? "npm.cmd" : "npm",
   ["run", "build"],

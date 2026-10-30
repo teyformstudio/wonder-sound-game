@@ -2,7 +2,7 @@ import {writeLegal} from "./packaging.mjs";
 import path from "node:path";
 import fs from "node:fs";import{spawnSync}from"node:child_process";
 const env={...process.env,VITE_PLATFORM:"standalone"};
-for(const args of [["node_modules/typescript/bin/tsc","--noEmit"],["node_modules/vite/bin/vite.js","build","--outDir","web-dist"]]){const r=spawnSync(process.execPath,args,{env,stdio:"inherit"});if(r.status)process.exit(r.status);}
+for(const args of [["scripts/test-core.mjs"],["node_modules/typescript/bin/tsc","--noEmit"],["node_modules/vite/bin/vite.js","build","--outDir","web-dist"]]){const r=spawnSync(process.execPath,args,{env,stdio:"inherit"});if(r.status)process.exit(r.status);}
 fs.cpSync("website","web-dist",{recursive:true});
 const base="https://wonder-sound-game.pages.dev";
 let html=fs.readFileSync("web-dist/index.html","utf8");
