@@ -1,6 +1,6 @@
 # Wonder Sound
 
-A musical playground with four original SVG characters. Each musician reacts to its own notes. Forty styles, twelve sampled drum kits and 52 melodic timbres, five authored melodic arrangements per style, compatible neighbouring motifs, forty harmony pages and seven modes. English, Russian and Spanish; light and dark themes. Dubstep A and B use the two approved kicks; the Intelligent DnB replacement is still awaiting an embeddable source. See third_party/drums/ for sample provenance and license notices.
+A musical playground with four original SVG characters. Each musician reacts to its own notes. Forty styles, eleven sampled drum kits and 52 melodic timbres, five authored melodic arrangements per style, compatible neighbouring motifs, forty harmony pages and seven modes. English, Russian and Spanish; light and dark themes. Dubstep A and B use the two approved kicks; the Intelligent DnB replacement is still awaiting an embeddable source. See third_party/drums/ for sample provenance and license notices.
 
 ## Run
 

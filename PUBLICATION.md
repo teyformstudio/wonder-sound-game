@@ -20,3 +20,7 @@ Portal ZIP about 8.6MB; 82 files, 12.2MB unpacked including legal source. Full a
 Three composed covers: 1920×1080, 800×1200, 800×800. Two silent 18s animated previews: 1920×1080 and 1080×1620, derived from actual artwork, not presented as live screen recordings.
 
 Final technical candidate: 38f5314, CrazyGames build 77f5d56c-de24-45b2-9d8d-7c58402a100f. Real Preview detects init, loading start/stop, gameplay start automatically when all drum bytes and the creative stage are ready. Official QA showed 5.6MB / 3.6 seconds. The sequencer's Stop is separate from leaving the creative scene; dialogs are gameplay breaks. Platform mute and persisted English selection were verified in the live SDK. Core, MediaRecorder/export, multitouch and 60 actual en/es/ru layout cases passed. Final submission is a separate portal state.
+
+## Confirmed submission
+
+On 2026-10-30 the user explicitly authorized accepting Developer Portal Terms and final submission. CrazyGames displays AWAITING REVIEW and Submitted for build 77f5d56c-de24-45b2-9d8d-7c58402a100f (submission 59ad1177-1a33-47c5-ae10-5ae3036d7ecf). Approval and platform publication are pending. User confirmed authorship of the code and testing by another person; this record does not establish the provenance or exclusive rights of supplied artwork.
